@@ -1,0 +1,40 @@
+{
+  "run_id": "RUN-20261219-093707-dd99",
+  "started_at": "2026-12-19T09:37:07Z",
+  "predictor": "dify-api",
+  "source_count": 1,
+  "processed": 1,
+  "accepted": 1,
+  "inserted": 0,
+  "unchanged": 0,
+  "ai_refreshed": 1,
+  "failed": 0,
+  "unassigned": 0,
+  "failure_kinds": {},
+  "bitable": {
+    "created": 1,
+    "updated": 0,
+    "unchanged": 0,
+    "failed": 0
+  },
+  "summary": {
+    "feedback_count": 1,
+    "review_status": {
+      "已确认": 1
+    },
+    "process_status": {
+      "待处理": 1
+    },
+    "refund_risk": {
+      "低": 1
+    },
+    "by_type": {
+      "性能与稳定性": 1
+    },
+    "bitable_linked": 1,
+    "open_exception_count": 0,
+    "open_exception_kinds": {},
+    "open_exceptions": []
+  },
+  "finished_at": "2026-12-19T09:37:07Z"
+}

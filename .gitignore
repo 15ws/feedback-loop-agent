@@ -1,0 +1,29 @@
+# ---- secrets / local configuration ----
+.env
+*.env
+!.env.example
+*.secret
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# ---- local runtime output (keep the synthetic evidence DB) ----
+w3/runtime/*
+!w3/runtime/feedback_ops_prod.sqlite3
+w3/tests/_work/
+w3/tests/_tmp_pytest/
+w3/tests/_pytest_out.txt
+
+# ---- editors / OS ----
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+~$*.xlsx

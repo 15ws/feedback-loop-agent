@@ -1,0 +1,16 @@
+{
+  "uid": "APP-001",
+  "process": {
+    "action": "updated",
+    "changed_fields": [
+      "assignee",
+      "process_status"
+    ]
+  },
+  "bitable": {
+    "created": 0,
+    "updated": 1,
+    "unchanged": 0,
+    "failed": 0
+  }
+}

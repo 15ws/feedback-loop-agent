@@ -1,0 +1,9 @@
+# 不把密钥和本机运行产物提交到版本库
+.env
+runtime/*
+!runtime/feedback_ops_prod.sqlite3
+tests/_work/
+tests/_tmp_pytest/
+tests/_pytest_out.txt
+__pycache__/
+*.pyc

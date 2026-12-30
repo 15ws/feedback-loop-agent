@@ -1,0 +1,26 @@
+name: CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: windows-latest
+    env:
+      PYTHONUTF8: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install dependencies
+        run: python -m pip install -r requirements.txt
+      - name: Run offline tests
+        run: python -X utf8 -m pytest -q w3/tests/test_feedback_ops.py w4/tests/test_w4_retest.py -p no:cacheprovider
+      - name: Validate W1 data and templates
+        run: python -X utf8 tools/validate_w1.py
+      - name: Validate W4 evidence
+        run: python -X utf8 w4/tools/verify_w4.py

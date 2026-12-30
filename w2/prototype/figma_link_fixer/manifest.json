@@ -1,0 +1,12 @@
+{
+  "name": "FeedbackLoop Figma Link Fixer",
+  "id": "149129210419302711",
+  "api": "1.0.0",
+  "main": "code.js",
+  "ui": "ui.html",
+  "editorType": ["figma"],
+  "documentAccess": "dynamic-page",
+  "networkAccess": {
+    "allowedDomains": ["none"]
+  }
+}

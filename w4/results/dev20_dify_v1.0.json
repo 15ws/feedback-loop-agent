@@ -1,0 +1,550 @@
+{
+  "probe": "dev20_dify_v1.0",
+  "purpose": "out-of-sample rule check only; official score stays EVAL 120",
+  "dify_base": "https://api.dify.ai/v1",
+  "started_at": "2026-12-19T10:13:00Z",
+  "finished_at": "2026-12-19T10:13:56Z",
+  "count": 20,
+  "items": [
+    {
+      "uid": "APP-D01",
+      "channel": "应用商店评论",
+      "raw_text": "最近打开 App 要等好几秒，有时直接白屏。",
+      "attempts": [
+        {
+          "attempt": 1,
+          "ok": true,
+          "latency_seconds": 2.56
+        }
+      ],
+      "outputs": {
+        "result_json": "{\"parse_status\": \"ok\", \"feedback_uid\": \"APP-D01\", \"channel\": \"应用商店评论\", \"problem_type\": \"性能与稳定性\", \"refund_risk\": \"低\", \"owner_team\": \"产品\", \"group_id\": \"G13\", \"group_title\": \"卡顿 / 加载慢 / 白屏\", \"confidence\": 0.92, \"evidence_quote\": \"最近打开 App 要等好几秒，有时直接白屏。\", \"evidence_verified\": true, \"needs_human_review\": false, \"review_reasons\": []}",
+        "parse_status": "ok",
+        "problem_type": "性能与稳定性",
+        "refund_risk": "低",
+        "owner_team": "产品",
+        "group_id": "G13",
+        "group_title": "卡顿 / 加载慢 / 白屏",
+        "confidence": 0.92,
+        "needs_human_review": false,
+        "evidence_verified": true,
+        "review_reasons": "",
+        "validation_errors": ""
+      },
+      "retrieved_at": "2026-12-19T10:13:02Z"
+    },
+    {
+      "uid": "APP-D02",
+      "channel": "应用商店评论",
+      "raw_text": "优惠券显示已使用，但我的订单根本没付款成功。",
+      "attempts": [
+        {
+          "attempt": 1,
+          "ok": true,
+          "latency_seconds": 3.03
+        }
+      ],
+      "outputs": {
+        "result_json": "{\"parse_status\": \"ok\", \"feedback_uid\": \"APP-D02\", \"channel\": \"应用商店评论\", \"problem_type\": \"功能缺陷\", \"refund_risk\": \"低\", \"owner_team\": \"产品\", \"group_id\": \"G03\", \"group_title\": \"优惠券不可用 / 显示异常\", \"confidence\": 0.9, \"evidence_quote\": \"优惠券显示已使用，但我的订单根本没付款成功。\", \"evidence_verified\": true, \"needs_human_review\": false, \"review_reasons\": []}",
+        "parse_status": "ok",
+        "problem_type": "功能缺陷",
+        "refund_risk": "低",
+        "owner_team": "产品",
+        "group_id": "G03",
+        "group_title": "优惠券不可用 / 显示异常",
+        "confidence": 0.9,
+        "needs_human_review": false,
+        "evidence_verified": true,
+        "review_reasons": "",
+        "validation_errors": ""
+      },
+      "retrieved_at": "2026-12-19T10:13:05Z"
+    },
+    {
+      "uid": "APP-D03",
+      "channel": "应用商店评论",
+      "raw_text": "能不能加一个“常买清单”？每次复购都要重新搜。",
+      "attempts": [
+        {
+          "attempt": 1,
+          "ok": true,
+          "latency_seconds": 2.1
+        }
+      ],
+      "outputs": {
+        "result_json": "{\"parse_status\": \"ok\", \"feedback_uid\": \"APP-D03\", \"channel\": \"应用商店评论\", \"problem_type\": \"咨询与建议\", \"refund_risk\": \"低\", \"owner_team\": \"产品\", \"group_id\": \"G15\", \"group_title\": \"功能建议（新功能/体验优化）\", \"confidence\": 0.93, \"evidence_quote\": \"能不能加一个“常买清单”？每次复购都要重新搜。\", \"evidence_verified\": true, \"needs_human_review\": false, \"review_reasons\": []}",
+        "parse_status": "ok",
+        "problem_type": "咨询与建议",
+        "refund_risk": "低",
+        "owner_team": "产品",
+        "group_id": "G15",
+        "group_title": "功能建议（新功能/体验优化）",
+        "confidence": 0.93,
+        "needs_human_review": false,
+        "evidence_verified": true,
+        "review_reasons": "",
+        "validation_errors": ""
+      },
+      "retrieved_at": "2026-12-19T10:13:07Z"
+    },
+    {
+      "uid": "APP-D04",
+      "channel": "应用商店评论",
+      "raw_text": "售后电话总是打不通，一直说坐席忙。",
+      "attempts": [
+        {
+          "attempt": 1,
+          "ok": true,
+          "latency_seconds": 2.25
+        }
+      ],
+      "outputs": {
+        "result_json": "{\"parse_status\": \"ok\", \"feedback_uid\": \"APP-D04\", \"channel\": \"应用商店评论\", \"problem_type\": \"服务体验\", \"refund_risk\": \"低\", \"owner_team\": \"客服\", \"group_id\": \"G08\", \"group_title\": \"客服响应慢 / 态度差\", \"confidence\": 0.92, \"evidence_quote\": \"售后电话总是打不通，一直说坐席忙。\", \"evidence_verified\": true, \"needs_human_review\": false, \"review_reasons\": []}",
+        "parse_status": "ok",
+        "problem_type": "服务体验",
+        "refund_risk": "低",
+        "owner_team": "客服",
+        "group_id": "G08",
+        "group_title": "客服响应慢 / 态度差",
+        "confidence": 0.92,
+        "needs_human_review": false,
+        "evidence_verified": true,
+        "review_reasons": "",
+        "validation_errors": ""
+      },
+      "retrieved_at": "2026-12-19T10:13:10Z"
+    },
+    {
+      "uid": "APP-D05",
+      "channel": "应用商店评论",
+      "raw_text": "会员费被扣了两次，赶紧退我一份。",
+      "attempts": [
+        {
+          "attempt": 1,
+          "ok": true,
+          "latency_seconds": 2.12
+        }
+      ],
+      "outputs": {
+        "result_json": "{\"parse_status\": \"ok\", \"feedback_uid\": \"APP-D05\", \"channel\": \"应用商店评论\", \"problem_type\": \"支付与退款\", \"refund_risk\": \"高\", \"owner_team\": \"客服\", \"group_id\": \"G02\", \"group_title\": \"重复扣款 / 支付状态异常\", \"confidence\": 0.96, \"evidence_quote\": \"会员费被扣了两次，赶紧退我一份。\", \"evidence_verified\": true, \"needs_human_review\": true, \"review_reasons\": [\"模型标记需人工复核\", \"已明确提出退款\", \"高风险退款必须先人工复核\"]}",
+        "parse_status": "ok",
+        "problem_type": "支付与退款",
+        "refund_risk": "高",
+        "owner_team": "客服",
+        "group_id": "G02",
+        "group_title": "重复扣款 / 支付状态异常",
+        "confidence": 0.96,
+        "needs_human_review": true,
+        "evidence_verified": true,
+        "review_reasons": "模型标记需人工复核；已明确提出退款；高风险退款必须先人工复核",
+        "validation_errors": ""
+      },
+      "retrieved_at": "2026-12-19T10:13:12Z"
+    },
+    {
+      "uid": "CS-D01",
+      "channel": "客服工单",
+      "raw_text": "用户反馈：新人券领了却显示“已使用”，订单还没支付。",
+      "attempts": [
+        {
+          "attempt": 1,
+          "ok": true,
+          "latency_seconds": 2.92
+        }
+      ],
+      "outputs": {
+        "result_json": "{\"parse_status\": \"ok\", \"feedback_uid\": \"CS-D01\", \"channel\": \"客服工单\", \"problem_type\": \"功能缺陷\", \"refund_risk\": \"低\", \"owner_team\": \"产品\", \"group_id\": \"G03\", \"group_title\": \"优惠券不可用 / 显示异常\", \"confidence\": 0.93, \"evidence_quote\": \"新人券领了却显示“已使用”，订单还没支付。\", \"evidence_verified\": true, \"needs_human_review\": false, \"review_reasons\": []}",
+        "parse_status": "ok",
+        "problem_type": "功能缺陷",
+        "refund_risk": "低",
+        "owner_team": "产品",
+        "group_id": "G03",
+        "group_title": "优惠券不可用 / 显示异常",
+        "confidence": 0.93,
+        "needs_human_review": false,
+        "evidence_verified": true,
+        "review_reasons": "",
+        "validation_errors": ""
+      },
+      "retrieved_at": "2026-12-19T10:13:15Z"
+    },
+    {
+      "uid": "CS-D02",
+      "channel": "客服工单",
+      "raw_text": "用户说自动续费忘记关了，这个月不想要了，问能不能退。",
+      "attempts": [
+        {
+          "attempt": 1,
+          "ok": true,
+          "latency_seconds": 2.96
+        }
+      ],
+      "outputs": {
+        "result_json": "{\"parse_status\": \"ok\", \"feedback_uid\": \"CS-D02\", \"channel\": \"客服工单\", \"problem_type\": \"支付与退款\", \"refund_risk\": \"中\", \"owner_team\": \"客服\", \"group_id\": \"G04\", \"group_title\": \"自动续费争议\", \"confidence\": 0.88, \"evidence_quote\": \"用户说自动续费忘记关了，这个月不想要了，问能不能退。\", \"evidence_verified\": true, \"needs_human_review\": false, \"review_reasons\": []}",
+        "parse_status": "ok",
+        "problem_type": "支付与退款",
+        "refund_risk": "中",
+        "owner_team": "客服",
+        "group_id": "G04",
+        "group_title": "自动续费争议",
+        "confidence": 0.88,
+        "needs_human_review": false,
+        "evidence_verified": true,
+        "review_reasons": "",
+        "validation_errors": ""
+      },
+      "retrieved_at": "2026-12-19T10:13:18Z"
+    },
+    {
+      "uid": "CS-D03",
+      "channel": "客服工单",
+      "raw_text": "用户咨询怎么开发票，发票抬头填错了在哪里改。",
+      "attempts": [
+        {
+          "attempt": 1,
+          "ok": true,
+          "latency_seconds": 2.79
+        }
+      ],
+      "outputs": {
+        "result_json": "{\"parse_status\": \"ok\", \"feedback_uid\": \"CS-D03\", \"channel\": \"客服工单\", \"problem_type\": \"咨询与建议\", \"refund_risk\": \"低\", \"owner_team\": \"客服\", \"group_id\": \"G20\", \"group_title\": \"发票开具 / 改开\", \"confidence\": 0.93, \"evidence_quote\": \"用户咨询怎么开发票，发票抬头填错了在哪里改。\", \"evidence_verified\": true, \"needs_human_review\": false, \"review_reasons\": []}",
+        "parse_status": "ok",
+        "problem_type": "咨询与建议",
+        "refund_risk": "低",
+        "owner_team": "客服",
+        "group_id": "G20",
+        "group_title": "发票开具 / 改开",
+        "confidence": 0.93,
+        "needs_human_review": false,
+        "evidence_verified": true,
+        "review_reasons": "",
+        "validation_errors": ""
+      },
+      "retrieved_at": "2026-12-19T10:13:20Z"
+    },
+    {
+      "uid": "CS-D04",
+      "channel": "客服工单",
+      "raw_text": "用户说 App 登不上，验证码一直提示已过期。",
+      "attempts": [
+        {
+          "attempt": 1,
+          "ok": true,
+          "latency_seconds": 2.36
+        }
+      ],
+      "outputs": {
+        "result_json": "{\"parse_status\": \"ok\", \"feedback_uid\": \"CS-D04\", \"channel\": \"客服工单\", \"problem_type\": \"账号与权限\", \"refund_risk\": \"低\", \"owner_team\": \"产品\", \"group_id\": \"G09\", \"group_title\": \"验证码收不到 / 登录失败\", \"confidence\": 0.94, \"evidence_quote\": \"用户说 App 登不上，验证码一直提示已过期。\", \"evidence_verified\": true, \"needs_human_review\": false, \"review_reasons\": []}",
+        "parse_status": "ok",
+        "problem_type": "账号与权限",
+        "refund_risk": "低",
+        "owner_team": "产品",
+        "group_id": "G09",
+        "group_title": "验证码收不到 / 登录失败",
+        "confidence": 0.94,
+        "needs_human_review": false,
+        "evidence_verified": true,
+        "review_reasons": "",
+        "validation_errors": ""
+      },
+      "retrieved_at": "2026-12-19T10:13:23Z"
+    },
+    {
+      "uid": "CS-D05",
+      "channel": "客服工单",
+      "raw_text": "用户投诉客服答应回电却一直没有联系。",
+      "attempts": [
+        {
+          "attempt": 1,
+          "ok": true,
+          "latency_seconds": 2.46
+        }
+      ],
+      "outputs": {
+        "result_json": "{\"parse_status\": \"ok\", \"feedback_uid\": \"CS-D05\", \"channel\": \"客服工单\", \"problem_type\": \"服务体验\", \"refund_risk\": \"低\", \"owner_team\": \"客服\", \"group_id\": \"G22\", \"group_title\": \"服务承诺未兑现（未回电）\", \"confidence\": 0.94, \"evidence_quote\": \"用户投诉客服答应回电却一直没有联系。\", \"evidence_verified\": true, \"needs_human_review\": false, \"review_reasons\": []}",
+        "parse_status": "ok",
+        "problem_type": "服务体验",
+        "refund_risk": "低",
+        "owner_team": "客服",
+        "group_id": "G22",
+        "group_title": "服务承诺未兑现（未回电）",
+        "confidence": 0.94,
+        "needs_human_review": false,
+        "evidence_verified": true,
+        "review_reasons": "",
+        "validation_errors": ""
+      },
+      "retrieved_at": "2026-12-19T10:13:25Z"
+    },
+    {
+      "uid": "COM-D01",
+      "channel": "社群问卷",
+      "raw_text": "物流信息停在“已揽收”两天了，一直没更新。",
+      "attempts": [
+        {
+          "attempt": 1,
+          "ok": true,
+          "latency_seconds": 2.26
+        }
+      ],
+      "outputs": {
+        "result_json": "{\"parse_status\": \"ok\", \"feedback_uid\": \"COM-D01\", \"channel\": \"社群问卷\", \"problem_type\": \"物流与交付\", \"refund_risk\": \"低\", \"owner_team\": \"客服\", \"group_id\": \"G12\", \"group_title\": \"物流信息不更新\", \"confidence\": 0.92, \"evidence_quote\": \"物流信息停在“已揽收”两天了，一直没更新。\", \"evidence_verified\": true, \"needs_human_review\": false, \"review_reasons\": []}",
+        "parse_status": "ok",
+        "problem_type": "物流与交付",
+        "refund_risk": "低",
+        "owner_team": "客服",
+        "group_id": "G12",
+        "group_title": "物流信息不更新",
+        "confidence": 0.92,
+        "needs_human_review": false,
+        "evidence_verified": true,
+        "review_reasons": "",
+        "validation_errors": ""
+      },
+      "retrieved_at": "2026-12-19T10:13:27Z"
+    },
+    {
+      "uid": "COM-D02",
+      "channel": "社群问卷",
+      "raw_text": "希望 App 能加一个“附近自提点”地图，找自提点太麻烦了。",
+      "attempts": [
+        {
+          "attempt": 1,
+          "ok": true,
+          "latency_seconds": 2.9
+        }
+      ],
+      "outputs": {
+        "result_json": "{\"parse_status\": \"ok\", \"feedback_uid\": \"COM-D02\", \"channel\": \"社群问卷\", \"problem_type\": \"咨询与建议\", \"refund_risk\": \"低\", \"owner_team\": \"产品\", \"group_id\": \"G15\", \"group_title\": \"功能建议（新功能/体验优化）\", \"confidence\": 0.93, \"evidence_quote\": \"希望 App 能加一个“附近自提点”地图，找自提点太麻烦了。\", \"evidence_verified\": true, \"needs_human_review\": false, \"review_reasons\": []}",
+        "parse_status": "ok",
+        "problem_type": "咨询与建议",
+        "refund_risk": "低",
+        "owner_team": "产品",
+        "group_id": "G15",
+        "group_title": "功能建议（新功能/体验优化）",
+        "confidence": 0.93,
+        "needs_human_review": false,
+        "evidence_verified": true,
+        "review_reasons": "",
+        "validation_errors": ""
+      },
+      "retrieved_at": "2026-12-19T10:13:30Z"
+    },
+    {
+      "uid": "COM-D03",
+      "channel": "社群问卷",
+      "raw_text": "我的账户里突然多了一个陌生手机号，还收到别处的订单短信，怎么回事？",
+      "attempts": [
+        {
+          "attempt": 1,
+          "ok": true,
+          "latency_seconds": 2.46
+        }
+      ],
+      "outputs": {
+        "result_json": "{\"parse_status\": \"ok\", \"feedback_uid\": \"COM-D03\", \"channel\": \"社群问卷\", \"problem_type\": \"账号与权限\", \"refund_risk\": \"低\", \"owner_team\": \"产品\", \"group_id\": \"G26\", \"group_title\": \"个人信息 / 手机号异常\", \"confidence\": 0.91, \"evidence_quote\": \"我的账户里突然多了一个陌生手机号，还收到别处的订单短信，怎么回事？\", \"evidence_verified\": true, \"needs_human_review\": false, \"review_reasons\": []}",
+        "parse_status": "ok",
+        "problem_type": "账号与权限",
+        "refund_risk": "低",
+        "owner_team": "产品",
+        "group_id": "G26",
+        "group_title": "个人信息 / 手机号异常",
+        "confidence": 0.91,
+        "needs_human_review": false,
+        "evidence_verified": true,
+        "review_reasons": "",
+        "validation_errors": ""
+      },
+      "retrieved_at": "2026-12-19T10:13:33Z"
+    },
+    {
+      "uid": "COM-D04",
+      "channel": "社群问卷",
+      "raw_text": "客服一直复制粘贴话术回复我，根本不管我说什么。",
+      "attempts": [
+        {
+          "attempt": 1,
+          "ok": true,
+          "latency_seconds": 2.45
+        }
+      ],
+      "outputs": {
+        "result_json": "{\"parse_status\": \"ok\", \"feedback_uid\": \"COM-D04\", \"channel\": \"社群问卷\", \"problem_type\": \"服务体验\", \"refund_risk\": \"低\", \"owner_team\": \"客服\", \"group_id\": \"G08\", \"group_title\": \"客服响应慢 / 态度差\", \"confidence\": 0.88, \"evidence_quote\": \"客服一直复制粘贴话术回复我，根本不管我说什么。\", \"evidence_verified\": true, \"needs_human_review\": false, \"review_reasons\": []}",
+        "parse_status": "ok",
+        "problem_type": "服务体验",
+        "refund_risk": "低",
+        "owner_team": "客服",
+        "group_id": "G08",
+        "group_title": "客服响应慢 / 态度差",
+        "confidence": 0.88,
+        "needs_human_review": false,
+        "evidence_verified": true,
+        "review_reasons": "",
+        "validation_errors": ""
+      },
+      "retrieved_at": "2026-12-19T10:13:35Z"
+    },
+    {
+      "uid": "COM-D05",
+      "channel": "社群问卷",
+      "raw_text": "年卡到期后没提醒就自动扣了 199，我要求退掉这一笔。",
+      "attempts": [
+        {
+          "attempt": 1,
+          "ok": true,
+          "latency_seconds": 2.26
+        }
+      ],
+      "outputs": {
+        "result_json": "{\"parse_status\": \"ok\", \"feedback_uid\": \"COM-D05\", \"channel\": \"社群问卷\", \"problem_type\": \"支付与退款\", \"refund_risk\": \"高\", \"owner_team\": \"客服\", \"group_id\": \"G04\", \"group_title\": \"自动续费争议\", \"confidence\": 0.95, \"evidence_quote\": \"年卡到期后没提醒就自动扣了 199，我要求退掉这一笔。\", \"evidence_verified\": true, \"needs_human_review\": true, \"review_reasons\": [\"模型标记需人工复核\", \"已明确提出退款\", \"高风险退款必须先人工复核\"]}",
+        "parse_status": "ok",
+        "problem_type": "支付与退款",
+        "refund_risk": "高",
+        "owner_team": "客服",
+        "group_id": "G04",
+        "group_title": "自动续费争议",
+        "confidence": 0.95,
+        "needs_human_review": true,
+        "evidence_verified": true,
+        "review_reasons": "模型标记需人工复核；已明确提出退款；高风险退款必须先人工复核",
+        "validation_errors": ""
+      },
+      "retrieved_at": "2026-12-19T10:13:38Z"
+    },
+    {
+      "uid": "SAL-D01",
+      "channel": "销售/客户成功",
+      "raw_text": "客户反馈一笔团款付了两次，要求核实后退回多扣的金额。",
+      "attempts": [
+        {
+          "attempt": 1,
+          "ok": true,
+          "latency_seconds": 2.53
+        }
+      ],
+      "outputs": {
+        "result_json": "{\"parse_status\": \"ok\", \"feedback_uid\": \"SAL-D01\", \"channel\": \"销售/客户成功\", \"problem_type\": \"支付与退款\", \"refund_risk\": \"高\", \"owner_team\": \"客服\", \"group_id\": \"G02\", \"group_title\": \"重复扣款 / 支付状态异常\", \"confidence\": 0.93, \"evidence_quote\": \"客户反馈一笔团款付了两次，要求核实后退回多扣的金额。\", \"evidence_verified\": true, \"needs_human_review\": true, \"review_reasons\": [\"模型标记需人工复核\", \"已明确提出退款\", \"已发生重复扣款资金损失\", \"高风险退款必须先人工复核\"]}",
+        "parse_status": "ok",
+        "problem_type": "支付与退款",
+        "refund_risk": "高",
+        "owner_team": "客服",
+        "group_id": "G02",
+        "group_title": "重复扣款 / 支付状态异常",
+        "confidence": 0.93,
+        "needs_human_review": true,
+        "evidence_verified": true,
+        "review_reasons": "模型标记需人工复核；已明确提出退款；已发生重复扣款资金损失；高风险退款必须先人工复核",
+        "validation_errors": ""
+      },
+      "retrieved_at": "2026-12-19T10:13:40Z"
+    },
+    {
+      "uid": "SAL-D02",
+      "channel": "销售/客户成功",
+      "raw_text": "客户反馈员工注册企业账号时一直提示“企业信息未认证”，联系不上审核。",
+      "attempts": [
+        {
+          "attempt": 1,
+          "ok": true,
+          "latency_seconds": 7.49
+        }
+      ],
+      "outputs": {
+        "result_json": "{\"parse_status\": \"ok\", \"feedback_uid\": \"SAL-D02\", \"channel\": \"销售/客户成功\", \"problem_type\": \"账号与权限\", \"refund_risk\": \"低\", \"owner_team\": \"产品\", \"group_id\": \"G27\", \"group_title\": \"企业账号无法登录 / 未认证\", \"confidence\": 0.88, \"evidence_quote\": \"客户反馈员工注册企业账号时一直提示“企业信息未认证”，联系不上审核。\", \"evidence_verified\": true, \"needs_human_review\": false, \"review_reasons\": []}",
+        "parse_status": "ok",
+        "problem_type": "账号与权限",
+        "refund_risk": "低",
+        "owner_team": "产品",
+        "group_id": "G27",
+        "group_title": "企业账号无法登录 / 未认证",
+        "confidence": 0.88,
+        "needs_human_review": false,
+        "evidence_verified": true,
+        "review_reasons": "",
+        "validation_errors": ""
+      },
+      "retrieved_at": "2026-12-19T10:13:48Z"
+    },
+    {
+      "uid": "SAL-D03",
+      "channel": "销售/客户成功",
+      "raw_text": "客户说上一批发票的税率开错了，金额差了 800 元，想让财务重新开。",
+      "attempts": [
+        {
+          "attempt": 1,
+          "ok": true,
+          "latency_seconds": 3.06
+        }
+      ],
+      "outputs": {
+        "result_json": "{\"parse_status\": \"ok\", \"feedback_uid\": \"SAL-D03\", \"channel\": \"销售/客户成功\", \"problem_type\": \"咨询与建议\", \"refund_risk\": \"中\", \"owner_team\": \"客服\", \"group_id\": \"G20\", \"group_title\": \"发票开具 / 改开\", \"confidence\": 0.86, \"evidence_quote\": \"客户说上一批发票的税率开错了，金额差了 800 元，想让财务重新开。\", \"evidence_verified\": true, \"needs_human_review\": false, \"review_reasons\": []}",
+        "parse_status": "ok",
+        "problem_type": "咨询与建议",
+        "refund_risk": "中",
+        "owner_team": "客服",
+        "group_id": "G20",
+        "group_title": "发票开具 / 改开",
+        "confidence": 0.86,
+        "needs_human_review": false,
+        "evidence_verified": true,
+        "review_reasons": "",
+        "validation_errors": ""
+      },
+      "retrieved_at": "2026-12-19T10:13:51Z"
+    },
+    {
+      "uid": "SAL-D04",
+      "channel": "销售/客户成功",
+      "raw_text": "客户说员工收到的粽子礼盒有两盒发霉了，要求更换。",
+      "attempts": [
+        {
+          "attempt": 1,
+          "ok": true,
+          "latency_seconds": 3.99
+        }
+      ],
+      "outputs": {
+        "result_json": "{\"parse_status\": \"ok\", \"feedback_uid\": \"SAL-D04\", \"channel\": \"销售/客户成功\", \"problem_type\": \"物流与交付\", \"refund_risk\": \"高\", \"owner_team\": \"客服\", \"group_id\": \"G05\", \"group_title\": \"发货/配送超时、生鲜变质\", \"confidence\": 0.8, \"evidence_quote\": \"员工收到的粽子礼盒有两盒发霉了，要求更换。\", \"evidence_verified\": true, \"needs_human_review\": true, \"review_reasons\": [\"模型标记需人工复核\", \"已明确要求更换变质商品，可能转为退款或补发，需要人工复核\", \"高风险退款必须先人工复核\"]}",
+        "parse_status": "ok",
+        "problem_type": "物流与交付",
+        "refund_risk": "高",
+        "owner_team": "客服",
+        "group_id": "G05",
+        "group_title": "发货/配送超时、生鲜变质",
+        "confidence": 0.8,
+        "needs_human_review": true,
+        "evidence_verified": true,
+        "review_reasons": "模型标记需人工复核；已明确要求更换变质商品，可能转为退款或补发，需要人工复核；高风险退款必须先人工复核",
+        "validation_errors": ""
+      },
+      "retrieved_at": "2026-12-19T10:13:55Z"
+    },
+    {
+      "uid": "SAL-D05",
+      "channel": "销售/客户成功",
+      "raw_text": "客户问 50 人的企业下午茶团购能不能先给报价单和合同模板。",
+      "attempts": [
+        {
+          "attempt": 1,
+          "ok": true,
+          "latency_seconds": 1.78
+        }
+      ],
+      "outputs": {
+        "result_json": "{\"parse_status\": \"ok\", \"feedback_uid\": \"SAL-D05\", \"channel\": \"销售/客户成功\", \"problem_type\": \"咨询与建议\", \"refund_risk\": \"低\", \"owner_team\": \"销售\", \"group_id\": \"G18\", \"group_title\": \"企业采购/合同/报价咨询\", \"confidence\": 0.92, \"evidence_quote\": \"客户问 50 人的企业下午茶团购能不能先给报价单和合同模板。\", \"evidence_verified\": true, \"needs_human_review\": false, \"review_reasons\": []}",
+        "parse_status": "ok",
+        "problem_type": "咨询与建议",
+        "refund_risk": "低",
+        "owner_team": "销售",
+        "group_id": "G18",
+        "group_title": "企业采购/合同/报价咨询",
+        "confidence": 0.92,
+        "needs_human_review": false,
+        "evidence_verified": true,
+        "review_reasons": "",
+        "validation_errors": ""
+      },
+      "retrieved_at": "2026-12-19T10:13:56Z"
+    }
+  ]
+}

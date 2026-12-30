@@ -1,0 +1,105 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "FeedbackLoop AI 原始输出 v1.0",
+  "description": "Dify LLM 节点被要求输出的 JSON 对象；parse_validate 代码节点按此做硬校验，并额外计算 needs_human_review。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "problem_type",
+    "refund_risk",
+    "owner_team",
+    "group_id",
+    "confidence",
+    "evidence_quote",
+    "needs_human_review",
+    "review_reasons"
+  ],
+  "properties": {
+    "problem_type": {
+      "type": "string",
+      "enum": [
+        "功能缺陷",
+        "性能与稳定性",
+        "支付与退款",
+        "账号与权限",
+        "物流与交付",
+        "服务体验",
+        "咨询与建议"
+      ]
+    },
+    "refund_risk": {
+      "type": "string",
+      "enum": [
+        "高",
+        "中",
+        "低"
+      ]
+    },
+    "owner_team": {
+      "type": "string",
+      "enum": [
+        "产品",
+        "运营",
+        "客服",
+        "销售",
+        "待确认"
+      ]
+    },
+    "group_id": {
+      "type": "string",
+      "enum": [
+        "G01",
+        "G02",
+        "G03",
+        "G04",
+        "G05",
+        "G06",
+        "G07",
+        "G08",
+        "G09",
+        "G10",
+        "G11",
+        "G12",
+        "G13",
+        "G14",
+        "G15",
+        "G16",
+        "G17",
+        "G18",
+        "G19",
+        "G20",
+        "G21",
+        "G22",
+        "G23",
+        "G24",
+        "G25",
+        "G26",
+        "G27",
+        "G28",
+        "G29",
+        "G30",
+        "G31"
+      ]
+    },
+    "confidence": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "evidence_quote": {
+      "type": "string",
+      "maxLength": 80,
+      "minLength": 1
+    },
+    "needs_human_review": {
+      "type": "boolean"
+    },
+    "review_reasons": {
+      "type": "array",
+      "maxItems": 5,
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

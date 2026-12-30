@@ -1,0 +1,120 @@
+{
+  "table_name_suggestion": "反馈待办",
+  "primary_field": "feedback_uid",
+  "field_type_hint": "先把表的第一列（主字段）改名为 feedback_uid；以下 28 个字段全部建议建为文本字段。group_title/ai_confidence 等也可显示为数字，但写入仍按文本处理。",
+  "fields": [
+    {
+      "field_name": "feedback_uid",
+      "type": "text"
+    },
+    {
+      "field_name": "channel",
+      "type": "text"
+    },
+    {
+      "field_name": "collected_at",
+      "type": "text"
+    },
+    {
+      "field_name": "raw_text",
+      "type": "text"
+    },
+    {
+      "field_name": "ai_problem_type",
+      "type": "text"
+    },
+    {
+      "field_name": "ai_refund_risk",
+      "type": "text"
+    },
+    {
+      "field_name": "ai_owner_team",
+      "type": "text"
+    },
+    {
+      "field_name": "ai_group_id",
+      "type": "text"
+    },
+    {
+      "field_name": "final_problem_type",
+      "type": "text"
+    },
+    {
+      "field_name": "final_refund_risk",
+      "type": "text"
+    },
+    {
+      "field_name": "final_owner_team",
+      "type": "text"
+    },
+    {
+      "field_name": "final_group_id",
+      "type": "text"
+    },
+    {
+      "field_name": "group_title",
+      "type": "text"
+    },
+    {
+      "field_name": "ai_confidence",
+      "type": "text"
+    },
+    {
+      "field_name": "ai_evidence_quote",
+      "type": "text"
+    },
+    {
+      "field_name": "ai_evidence_verified",
+      "type": "text"
+    },
+    {
+      "field_name": "ai_needs_human_review",
+      "type": "text"
+    },
+    {
+      "field_name": "ai_review_reasons",
+      "type": "text"
+    },
+    {
+      "field_name": "review_status",
+      "type": "text"
+    },
+    {
+      "field_name": "reviewer",
+      "type": "text"
+    },
+    {
+      "field_name": "reviewed_at",
+      "type": "text"
+    },
+    {
+      "field_name": "correction_reason",
+      "type": "text"
+    },
+    {
+      "field_name": "assignee",
+      "type": "text"
+    },
+    {
+      "field_name": "process_status",
+      "type": "text"
+    },
+    {
+      "field_name": "run_id",
+      "type": "text"
+    },
+    {
+      "field_name": "created_at",
+      "type": "text"
+    },
+    {
+      "field_name": "updated_at",
+      "type": "text"
+    },
+    {
+      "field_name": "last_reminded_at",
+      "type": "text"
+    }
+  ],
+  "note": "本文件是建表字段清单，不是飞书 API 的建表导入格式；飞书字段名必须与 field_name 完全一致。"
+}

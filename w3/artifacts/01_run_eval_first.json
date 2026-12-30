@@ -1,0 +1,49 @@
+{
+  "run_id": "RUN-20261219-010000-5400",
+  "started_at": "2026-12-19T01:00:00Z",
+  "predictor": "stub-gold-oracle",
+  "source_count": 120,
+  "processed": 120,
+  "accepted": 120,
+  "inserted": 120,
+  "unchanged": 0,
+  "ai_refreshed": 0,
+  "failed": 0,
+  "unassigned": 0,
+  "failure_kinds": {},
+  "bitable": {
+    "created": 120,
+    "updated": 0,
+    "unchanged": 0,
+    "failed": 0
+  },
+  "summary": {
+    "feedback_count": 120,
+    "review_status": {
+      "已确认": 99,
+      "待复核": 21
+    },
+    "process_status": {
+      "待处理": 120
+    },
+    "refund_risk": {
+      "低": 79,
+      "高": 21,
+      "中": 20
+    },
+    "by_type": {
+      "性能与稳定性": 12,
+      "支付与退款": 16,
+      "功能缺陷": 16,
+      "物流与交付": 25,
+      "服务体验": 11,
+      "账号与权限": 17,
+      "咨询与建议": 23
+    },
+    "bitable_linked": 120,
+    "open_exception_count": 0,
+    "open_exception_kinds": {},
+    "open_exceptions": []
+  },
+  "finished_at": "2026-12-19T01:00:00Z"
+}

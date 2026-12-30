@@ -1,0 +1,14 @@
+{
+  "uid": "APP-003",
+  "review": {
+    "action": "confirmed",
+    "changed_fields": [],
+    "review_status": "已确认"
+  },
+  "bitable": {
+    "created": 0,
+    "updated": 1,
+    "unchanged": 0,
+    "failed": 0
+  }
+}

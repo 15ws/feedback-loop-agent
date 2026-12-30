@@ -1,0 +1,3684 @@
+{
+  "schema": "feedback-agent.w4.evaluation.v1.0",
+  "generated_at_utc": "2026-12-19T10:18:37Z",
+  "provenance": {
+    "source_db": "w3\\runtime\\feedback_ops_prod.sqlite3",
+    "source_db_sha256": "6017925f40b51444a2f74194bfeeb24db2776d9f92000409678a3703902ae27e",
+    "template": "06_评测记录模板_v1.0.xlsx",
+    "template_sha256": "d5f3ef5c81854f6b0cdb0004bbf51f9c96a283a71fd3f77af0d84e75271a7018",
+    "gold_source": "tools/w1_data.py (EVAL=120, DEV=20); frozen gold not modified",
+    "official_score": "EVAL-120; DEV-20 is only a diagnostic and not in the 120 score",
+    "retest_limit": "v1.1 is a deterministic rule replay on the same real Dify v1.0 outputs; no new LLM response, no prompt edit, no online DB write.",
+    "model_run_120": {
+      "run_id": "RUN-20261219-094604-d08e",
+      "predictor": "dify-api",
+      "started_at": "2026-12-19T09:46:04Z",
+      "finished_at": "2026-12-19T09:46:04Z",
+      "processed": 120,
+      "accepted": 120,
+      "inserted": 40,
+      "unchanged": 11,
+      "ai_refreshed": 69,
+      "failed": 0,
+      "unassigned": 0,
+      "bitable": {
+        "created": 119,
+        "updated": 1,
+        "unchanged": 0,
+        "failed": 0
+      },
+      "summary": {
+        "feedback_count": 120,
+        "review_status": {
+          "已确认": 95,
+          "待复核": 25
+        },
+        "process_status": {
+          "待处理": 120
+        },
+        "refund_risk": {
+          "低": 77,
+          "高": 20,
+          "中": 23
+        },
+        "by_type": {
+          "性能与稳定性": 12,
+          "支付与退款": 16,
+          "功能缺陷": 16,
+          "物流与交付": 25,
+          "服务体验": 11,
+          "账号与权限": 17,
+          "咨询与建议": 23
+        },
+        "bitable_linked": 120,
+        "open_exception_count": 0,
+        "open_exception_kinds": {},
+        "open_exceptions": []
+      }
+    }
+  },
+  "db_state": {
+    "feedback_count": 120,
+    "review_counts": {
+      "已确认": 95,
+      "待复核": 25
+    },
+    "process_counts": {
+      "待处理": 120
+    },
+    "bitable_linked": 120,
+    "open_exceptions": 0,
+    "reminders": 240,
+    "reminder_slots": [
+      "2026-12-19T01:30:00Z",
+      "2026-12-19T09:30:00Z"
+    ]
+  },
+  "baseline": {
+    "n": 120,
+    "problem_type": {
+      "hit": 120,
+      "n": 120,
+      "rate": 1.0,
+      "pct": "100.00%",
+      "wilson95": [
+        0.969,
+        1.0
+      ]
+    },
+    "refund_risk": {
+      "hit": 109,
+      "n": 120,
+      "rate": 0.908333,
+      "pct": "90.83%",
+      "wilson95": [
+        0.8433,
+        0.948
+      ]
+    },
+    "owner_team": {
+      "hit": 118,
+      "n": 120,
+      "rate": 0.983333,
+      "pct": "98.33%",
+      "wilson95": [
+        0.9413,
+        0.9954
+      ]
+    },
+    "group_id": {
+      "hit": 118,
+      "n": 120,
+      "rate": 0.983333,
+      "pct": "98.33%",
+      "wilson95": [
+        0.9413,
+        0.9954
+      ]
+    },
+    "exact_all_fields": {
+      "hit": 107,
+      "n": 120,
+      "rate": 0.891667,
+      "pct": "89.17%",
+      "wilson95": [
+        0.8234,
+        0.9356
+      ]
+    },
+    "mismatch_count": 13,
+    "mismatch_uids": [
+      "APP-021",
+      "APP-027",
+      "APP-028",
+      "COM-005",
+      "COM-015",
+      "CS-001",
+      "CS-002",
+      "CS-004",
+      "CS-011",
+      "SAL-008",
+      "SAL-015",
+      "SAL-020",
+      "SAL-025"
+    ],
+    "risk_confusion": {
+      "labels": [
+        "低",
+        "中",
+        "高"
+      ],
+      "rows": "gold",
+      "cols": "predicted",
+      "matrix": [
+        [
+          74,
+          5,
+          0
+        ],
+        [
+          3,
+          16,
+          1
+        ],
+        [
+          0,
+          2,
+          19
+        ]
+      ],
+      "unknown_gold": [],
+      "unknown_pred": []
+    },
+    "owner_confusion": {
+      "labels": [
+        "产品",
+        "运营",
+        "客服",
+        "销售",
+        "待确认"
+      ],
+      "rows": "gold",
+      "cols": "predicted",
+      "matrix": [
+        [
+          46,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          5,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          63,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "unknown_gold": [],
+      "unknown_pred": []
+    },
+    "high_risk": {
+      "gold_high": 21,
+      "pred_high": 20,
+      "tp": 19,
+      "fp": 1,
+      "fn": 2,
+      "recall": {
+        "hit": 19,
+        "n": 21,
+        "rate": 0.904762,
+        "pct": "90.48%",
+        "wilson95": [
+          0.7109,
+          0.9735
+        ]
+      },
+      "precision": {
+        "hit": 19,
+        "n": 20,
+        "rate": 0.95,
+        "pct": "95.00%",
+        "wilson95": [
+          0.7639,
+          0.9911
+        ]
+      },
+      "f1": 0.9268,
+      "false_negatives": [
+        "CS-002",
+        "SAL-008"
+      ],
+      "false_positives": [
+        "APP-021"
+      ],
+      "gold_high_not_flagged_for_review": [
+        "CS-002",
+        "SAL-008"
+      ],
+      "missed_high_not_flagged_for_review": [
+        "CS-002",
+        "SAL-008"
+      ]
+    },
+    "review": {
+      "flagged": 25,
+      "unflagged": 95,
+      "flagged_errors": 4,
+      "flagged_correct": 21,
+      "unflagged_errors": 9,
+      "unflagged_correct": 86,
+      "errors_flagged": [
+        "APP-021",
+        "COM-015",
+        "SAL-020",
+        "SAL-025"
+      ],
+      "errors_unflagged": [
+        "APP-027",
+        "APP-028",
+        "CS-001",
+        "CS-002",
+        "CS-004",
+        "CS-011",
+        "COM-005",
+        "SAL-008",
+        "SAL-015"
+      ],
+      "auto_confirmed_accuracy": {
+        "hit": 86,
+        "n": 95,
+        "rate": 0.905263,
+        "pct": "90.53%",
+        "wilson95": [
+          0.8297,
+          0.9494
+        ]
+      }
+    },
+    "by_channel": {
+      "客服工单": {
+        "n": 30,
+        "problem_type": {
+          "hit": 30,
+          "n": 30,
+          "rate": 1.0,
+          "pct": "100.00%",
+          "wilson95": [
+            0.8865,
+            1.0
+          ]
+        },
+        "refund_risk": {
+          "hit": 26,
+          "n": 30,
+          "rate": 0.866667,
+          "pct": "86.67%",
+          "wilson95": [
+            0.7032,
+            0.9469
+          ]
+        },
+        "owner_team": {
+          "hit": 30,
+          "n": 30,
+          "rate": 1.0,
+          "pct": "100.00%",
+          "wilson95": [
+            0.8865,
+            1.0
+          ]
+        },
+        "group_id": {
+          "hit": 30,
+          "n": 30,
+          "rate": 1.0,
+          "pct": "100.00%",
+          "wilson95": [
+            0.8865,
+            1.0
+          ]
+        },
+        "exact_all_fields": {
+          "hit": 26,
+          "n": 30,
+          "rate": 0.866667,
+          "pct": "86.67%",
+          "wilson95": [
+            0.7032,
+            0.9469
+          ]
+        }
+      },
+      "应用商店评论": {
+        "n": 30,
+        "problem_type": {
+          "hit": 30,
+          "n": 30,
+          "rate": 1.0,
+          "pct": "100.00%",
+          "wilson95": [
+            0.8865,
+            1.0
+          ]
+        },
+        "refund_risk": {
+          "hit": 27,
+          "n": 30,
+          "rate": 0.9,
+          "pct": "90.00%",
+          "wilson95": [
+            0.7438,
+            0.9654
+          ]
+        },
+        "owner_team": {
+          "hit": 30,
+          "n": 30,
+          "rate": 1.0,
+          "pct": "100.00%",
+          "wilson95": [
+            0.8865,
+            1.0
+          ]
+        },
+        "group_id": {
+          "hit": 30,
+          "n": 30,
+          "rate": 1.0,
+          "pct": "100.00%",
+          "wilson95": [
+            0.8865,
+            1.0
+          ]
+        },
+        "exact_all_fields": {
+          "hit": 27,
+          "n": 30,
+          "rate": 0.9,
+          "pct": "90.00%",
+          "wilson95": [
+            0.7438,
+            0.9654
+          ]
+        }
+      },
+      "社群问卷": {
+        "n": 30,
+        "problem_type": {
+          "hit": 30,
+          "n": 30,
+          "rate": 1.0,
+          "pct": "100.00%",
+          "wilson95": [
+            0.8865,
+            1.0
+          ]
+        },
+        "refund_risk": {
+          "hit": 28,
+          "n": 30,
+          "rate": 0.933333,
+          "pct": "93.33%",
+          "wilson95": [
+            0.7868,
+            0.9815
+          ]
+        },
+        "owner_team": {
+          "hit": 30,
+          "n": 30,
+          "rate": 1.0,
+          "pct": "100.00%",
+          "wilson95": [
+            0.8865,
+            1.0
+          ]
+        },
+        "group_id": {
+          "hit": 30,
+          "n": 30,
+          "rate": 1.0,
+          "pct": "100.00%",
+          "wilson95": [
+            0.8865,
+            1.0
+          ]
+        },
+        "exact_all_fields": {
+          "hit": 28,
+          "n": 30,
+          "rate": 0.933333,
+          "pct": "93.33%",
+          "wilson95": [
+            0.7868,
+            0.9815
+          ]
+        }
+      },
+      "销售/客户成功": {
+        "n": 30,
+        "problem_type": {
+          "hit": 30,
+          "n": 30,
+          "rate": 1.0,
+          "pct": "100.00%",
+          "wilson95": [
+            0.8865,
+            1.0
+          ]
+        },
+        "refund_risk": {
+          "hit": 28,
+          "n": 30,
+          "rate": 0.933333,
+          "pct": "93.33%",
+          "wilson95": [
+            0.7868,
+            0.9815
+          ]
+        },
+        "owner_team": {
+          "hit": 28,
+          "n": 30,
+          "rate": 0.933333,
+          "pct": "93.33%",
+          "wilson95": [
+            0.7868,
+            0.9815
+          ]
+        },
+        "group_id": {
+          "hit": 28,
+          "n": 30,
+          "rate": 0.933333,
+          "pct": "93.33%",
+          "wilson95": [
+            0.7868,
+            0.9815
+          ]
+        },
+        "exact_all_fields": {
+          "hit": 26,
+          "n": 30,
+          "rate": 0.866667,
+          "pct": "86.67%",
+          "wilson95": [
+            0.7032,
+            0.9469
+          ]
+        }
+      }
+    },
+    "by_edge": {
+      "是": {
+        "n": 28,
+        "problem_type": {
+          "hit": 28,
+          "n": 28,
+          "rate": 1.0,
+          "pct": "100.00%",
+          "wilson95": [
+            0.8794,
+            1.0
+          ]
+        },
+        "refund_risk": {
+          "hit": 23,
+          "n": 28,
+          "rate": 0.821429,
+          "pct": "82.14%",
+          "wilson95": [
+            0.6441,
+            0.9212
+          ]
+        },
+        "owner_team": {
+          "hit": 27,
+          "n": 28,
+          "rate": 0.964286,
+          "pct": "96.43%",
+          "wilson95": [
+            0.8229,
+            0.9937
+          ]
+        },
+        "group_id": {
+          "hit": 27,
+          "n": 28,
+          "rate": 0.964286,
+          "pct": "96.43%",
+          "wilson95": [
+            0.8229,
+            0.9937
+          ]
+        },
+        "exact_all_fields": {
+          "hit": 22,
+          "n": 28,
+          "rate": 0.785714,
+          "pct": "78.57%",
+          "wilson95": [
+            0.6046,
+            0.8979
+          ]
+        }
+      },
+      "否": {
+        "n": 92,
+        "problem_type": {
+          "hit": 92,
+          "n": 92,
+          "rate": 1.0,
+          "pct": "100.00%",
+          "wilson95": [
+            0.9599,
+            1.0
+          ]
+        },
+        "refund_risk": {
+          "hit": 86,
+          "n": 92,
+          "rate": 0.934783,
+          "pct": "93.48%",
+          "wilson95": [
+            0.8649,
+            0.9698
+          ]
+        },
+        "owner_team": {
+          "hit": 91,
+          "n": 92,
+          "rate": 0.98913,
+          "pct": "98.91%",
+          "wilson95": [
+            0.941,
+            0.9981
+          ]
+        },
+        "group_id": {
+          "hit": 91,
+          "n": 92,
+          "rate": 0.98913,
+          "pct": "98.91%",
+          "wilson95": [
+            0.941,
+            0.9981
+          ]
+        },
+        "exact_all_fields": {
+          "hit": 85,
+          "n": 92,
+          "rate": 0.923913,
+          "pct": "92.39%",
+          "wilson95": [
+            0.8512,
+            0.9627
+          ]
+        }
+      }
+    },
+    "by_problem_type": {
+      "功能缺陷": {
+        "gold_n": 16,
+        "pred_n": 16,
+        "hits": 16,
+        "recall": {
+          "hit": 16,
+          "n": 16,
+          "rate": 1.0,
+          "pct": "100.00%",
+          "wilson95": [
+            0.8064,
+            1.0
+          ]
+        },
+        "precision": {
+          "hit": 16,
+          "n": 16,
+          "rate": 1.0,
+          "pct": "100.00%",
+          "wilson95": [
+            0.8064,
+            1.0
+          ]
+        }
+      },
+      "性能与稳定性": {
+        "gold_n": 12,
+        "pred_n": 12,
+        "hits": 12,
+        "recall": {
+          "hit": 12,
+          "n": 12,
+          "rate": 1.0,
+          "pct": "100.00%",
+          "wilson95": [
+            0.7575,
+            1.0
+          ]
+        },
+        "precision": {
+          "hit": 12,
+          "n": 12,
+          "rate": 1.0,
+          "pct": "100.00%",
+          "wilson95": [
+            0.7575,
+            1.0
+          ]
+        }
+      },
+      "支付与退款": {
+        "gold_n": 16,
+        "pred_n": 16,
+        "hits": 16,
+        "recall": {
+          "hit": 16,
+          "n": 16,
+          "rate": 1.0,
+          "pct": "100.00%",
+          "wilson95": [
+            0.8064,
+            1.0
+          ]
+        },
+        "precision": {
+          "hit": 16,
+          "n": 16,
+          "rate": 1.0,
+          "pct": "100.00%",
+          "wilson95": [
+            0.8064,
+            1.0
+          ]
+        }
+      },
+      "账号与权限": {
+        "gold_n": 17,
+        "pred_n": 17,
+        "hits": 17,
+        "recall": {
+          "hit": 17,
+          "n": 17,
+          "rate": 1.0,
+          "pct": "100.00%",
+          "wilson95": [
+            0.8157,
+            1.0
+          ]
+        },
+        "precision": {
+          "hit": 17,
+          "n": 17,
+          "rate": 1.0,
+          "pct": "100.00%",
+          "wilson95": [
+            0.8157,
+            1.0
+          ]
+        }
+      },
+      "物流与交付": {
+        "gold_n": 25,
+        "pred_n": 25,
+        "hits": 25,
+        "recall": {
+          "hit": 25,
+          "n": 25,
+          "rate": 1.0,
+          "pct": "100.00%",
+          "wilson95": [
+            0.8668,
+            1.0
+          ]
+        },
+        "precision": {
+          "hit": 25,
+          "n": 25,
+          "rate": 1.0,
+          "pct": "100.00%",
+          "wilson95": [
+            0.8668,
+            1.0
+          ]
+        }
+      },
+      "服务体验": {
+        "gold_n": 11,
+        "pred_n": 11,
+        "hits": 11,
+        "recall": {
+          "hit": 11,
+          "n": 11,
+          "rate": 1.0,
+          "pct": "100.00%",
+          "wilson95": [
+            0.7412,
+            1.0
+          ]
+        },
+        "precision": {
+          "hit": 11,
+          "n": 11,
+          "rate": 1.0,
+          "pct": "100.00%",
+          "wilson95": [
+            0.7412,
+            1.0
+          ]
+        }
+      },
+      "咨询与建议": {
+        "gold_n": 23,
+        "pred_n": 23,
+        "hits": 23,
+        "recall": {
+          "hit": 23,
+          "n": 23,
+          "rate": 1.0,
+          "pct": "100.00%",
+          "wilson95": [
+            0.8569,
+            1.0
+          ]
+        },
+        "precision": {
+          "hit": 23,
+          "n": 23,
+          "rate": 1.0,
+          "pct": "100.00%",
+          "wilson95": [
+            0.8569,
+            1.0
+          ]
+        }
+      }
+    },
+    "confidence": {
+      "min": 0.45,
+      "max": 0.95,
+      "mean": 0.8974,
+      "mean_correct": 0.9059,
+      "mean_wrong": 0.8277
+    }
+  },
+  "rule_replay": {
+    "n": 120,
+    "problem_type": {
+      "hit": 120,
+      "n": 120,
+      "rate": 1.0,
+      "pct": "100.00%",
+      "wilson95": [
+        0.969,
+        1.0
+      ]
+    },
+    "refund_risk": {
+      "hit": 117,
+      "n": 120,
+      "rate": 0.975,
+      "pct": "97.50%",
+      "wilson95": [
+        0.9291,
+        0.9915
+      ]
+    },
+    "owner_team": {
+      "hit": 119,
+      "n": 120,
+      "rate": 0.991667,
+      "pct": "99.17%",
+      "wilson95": [
+        0.9543,
+        0.9985
+      ]
+    },
+    "group_id": {
+      "hit": 119,
+      "n": 120,
+      "rate": 0.991667,
+      "pct": "99.17%",
+      "wilson95": [
+        0.9543,
+        0.9985
+      ]
+    },
+    "exact_all_fields": {
+      "hit": 116,
+      "n": 120,
+      "rate": 0.966667,
+      "pct": "96.67%",
+      "wilson95": [
+        0.9174,
+        0.987
+      ]
+    },
+    "mismatch_count": 4,
+    "mismatch_uids": [
+      "APP-021",
+      "CS-004",
+      "CS-011",
+      "SAL-020"
+    ],
+    "risk_confusion": {
+      "labels": [
+        "低",
+        "中",
+        "高"
+      ],
+      "rows": "gold",
+      "cols": "predicted",
+      "matrix": [
+        [
+          77,
+          2,
+          0
+        ],
+        [
+          0,
+          19,
+          1
+        ],
+        [
+          0,
+          0,
+          21
+        ]
+      ],
+      "unknown_gold": [],
+      "unknown_pred": []
+    },
+    "owner_confusion": {
+      "labels": [
+        "产品",
+        "运营",
+        "客服",
+        "销售",
+        "待确认"
+      ],
+      "rows": "gold",
+      "cols": "predicted",
+      "matrix": [
+        [
+          46,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          5,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          64,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "unknown_gold": [],
+      "unknown_pred": []
+    },
+    "high_risk": {
+      "gold_high": 21,
+      "pred_high": 22,
+      "tp": 21,
+      "fp": 1,
+      "fn": 0,
+      "recall": {
+        "hit": 21,
+        "n": 21,
+        "rate": 1.0,
+        "pct": "100.00%",
+        "wilson95": [
+          0.8454,
+          1.0
+        ]
+      },
+      "precision": {
+        "hit": 21,
+        "n": 22,
+        "rate": 0.954545,
+        "pct": "95.45%",
+        "wilson95": [
+          0.782,
+          0.9919
+        ]
+      },
+      "f1": 0.9767,
+      "false_negatives": [],
+      "false_positives": [
+        "APP-021"
+      ],
+      "gold_high_not_flagged_for_review": [],
+      "missed_high_not_flagged_for_review": []
+    },
+    "review": {
+      "flagged": 32,
+      "unflagged": 88,
+      "flagged_errors": 2,
+      "flagged_correct": 30,
+      "unflagged_errors": 2,
+      "unflagged_correct": 86,
+      "errors_flagged": [
+        "APP-021",
+        "SAL-020"
+      ],
+      "errors_unflagged": [
+        "CS-004",
+        "CS-011"
+      ],
+      "auto_confirmed_accuracy": {
+        "hit": 86,
+        "n": 88,
+        "rate": 0.977273,
+        "pct": "97.73%",
+        "wilson95": [
+          0.9209,
+          0.9937
+        ]
+      }
+    },
+    "by_channel": {
+      "客服工单": {
+        "n": 30,
+        "problem_type": {
+          "hit": 30,
+          "n": 30,
+          "rate": 1.0,
+          "pct": "100.00%",
+          "wilson95": [
+            0.8865,
+            1.0
+          ]
+        },
+        "refund_risk": {
+          "hit": 28,
+          "n": 30,
+          "rate": 0.933333,
+          "pct": "93.33%",
+          "wilson95": [
+            0.7868,
+            0.9815
+          ]
+        },
+        "owner_team": {
+          "hit": 30,
+          "n": 30,
+          "rate": 1.0,
+          "pct": "100.00%",
+          "wilson95": [
+            0.8865,
+            1.0
+          ]
+        },
+        "group_id": {
+          "hit": 30,
+          "n": 30,
+          "rate": 1.0,
+          "pct": "100.00%",
+          "wilson95": [
+            0.8865,
+            1.0
+          ]
+        },
+        "exact_all_fields": {
+          "hit": 28,
+          "n": 30,
+          "rate": 0.933333,
+          "pct": "93.33%",
+          "wilson95": [
+            0.7868,
+            0.9815
+          ]
+        }
+      },
+      "应用商店评论": {
+        "n": 30,
+        "problem_type": {
+          "hit": 30,
+          "n": 30,
+          "rate": 1.0,
+          "pct": "100.00%",
+          "wilson95": [
+            0.8865,
+            1.0
+          ]
+        },
+        "refund_risk": {
+          "hit": 29,
+          "n": 30,
+          "rate": 0.966667,
+          "pct": "96.67%",
+          "wilson95": [
+            0.8333,
+            0.9941
+          ]
+        },
+        "owner_team": {
+          "hit": 30,
+          "n": 30,
+          "rate": 1.0,
+          "pct": "100.00%",
+          "wilson95": [
+            0.8865,
+            1.0
+          ]
+        },
+        "group_id": {
+          "hit": 30,
+          "n": 30,
+          "rate": 1.0,
+          "pct": "100.00%",
+          "wilson95": [
+            0.8865,
+            1.0
+          ]
+        },
+        "exact_all_fields": {
+          "hit": 29,
+          "n": 30,
+          "rate": 0.966667,
+          "pct": "96.67%",
+          "wilson95": [
+            0.8333,
+            0.9941
+          ]
+        }
+      },
+      "社群问卷": {
+        "n": 30,
+        "problem_type": {
+          "hit": 30,
+          "n": 30,
+          "rate": 1.0,
+          "pct": "100.00%",
+          "wilson95": [
+            0.8865,
+            1.0
+          ]
+        },
+        "refund_risk": {
+          "hit": 30,
+          "n": 30,
+          "rate": 1.0,
+          "pct": "100.00%",
+          "wilson95": [
+            0.8865,
+            1.0
+          ]
+        },
+        "owner_team": {
+          "hit": 30,
+          "n": 30,
+          "rate": 1.0,
+          "pct": "100.00%",
+          "wilson95": [
+            0.8865,
+            1.0
+          ]
+        },
+        "group_id": {
+          "hit": 30,
+          "n": 30,
+          "rate": 1.0,
+          "pct": "100.00%",
+          "wilson95": [
+            0.8865,
+            1.0
+          ]
+        },
+        "exact_all_fields": {
+          "hit": 30,
+          "n": 30,
+          "rate": 1.0,
+          "pct": "100.00%",
+          "wilson95": [
+            0.8865,
+            1.0
+          ]
+        }
+      },
+      "销售/客户成功": {
+        "n": 30,
+        "problem_type": {
+          "hit": 30,
+          "n": 30,
+          "rate": 1.0,
+          "pct": "100.00%",
+          "wilson95": [
+            0.8865,
+            1.0
+          ]
+        },
+        "refund_risk": {
+          "hit": 30,
+          "n": 30,
+          "rate": 1.0,
+          "pct": "100.00%",
+          "wilson95": [
+            0.8865,
+            1.0
+          ]
+        },
+        "owner_team": {
+          "hit": 29,
+          "n": 30,
+          "rate": 0.966667,
+          "pct": "96.67%",
+          "wilson95": [
+            0.8333,
+            0.9941
+          ]
+        },
+        "group_id": {
+          "hit": 29,
+          "n": 30,
+          "rate": 0.966667,
+          "pct": "96.67%",
+          "wilson95": [
+            0.8333,
+            0.9941
+          ]
+        },
+        "exact_all_fields": {
+          "hit": 29,
+          "n": 30,
+          "rate": 0.966667,
+          "pct": "96.67%",
+          "wilson95": [
+            0.8333,
+            0.9941
+          ]
+        }
+      }
+    },
+    "by_edge": {
+      "是": {
+        "n": 28,
+        "problem_type": {
+          "hit": 28,
+          "n": 28,
+          "rate": 1.0,
+          "pct": "100.00%",
+          "wilson95": [
+            0.8794,
+            1.0
+          ]
+        },
+        "refund_risk": {
+          "hit": 27,
+          "n": 28,
+          "rate": 0.964286,
+          "pct": "96.43%",
+          "wilson95": [
+            0.8229,
+            0.9937
+          ]
+        },
+        "owner_team": {
+          "hit": 28,
+          "n": 28,
+          "rate": 1.0,
+          "pct": "100.00%",
+          "wilson95": [
+            0.8794,
+            1.0
+          ]
+        },
+        "group_id": {
+          "hit": 28,
+          "n": 28,
+          "rate": 1.0,
+          "pct": "100.00%",
+          "wilson95": [
+            0.8794,
+            1.0
+          ]
+        },
+        "exact_all_fields": {
+          "hit": 27,
+          "n": 28,
+          "rate": 0.964286,
+          "pct": "96.43%",
+          "wilson95": [
+            0.8229,
+            0.9937
+          ]
+        }
+      },
+      "否": {
+        "n": 92,
+        "problem_type": {
+          "hit": 92,
+          "n": 92,
+          "rate": 1.0,
+          "pct": "100.00%",
+          "wilson95": [
+            0.9599,
+            1.0
+          ]
+        },
+        "refund_risk": {
+          "hit": 90,
+          "n": 92,
+          "rate": 0.978261,
+          "pct": "97.83%",
+          "wilson95": [
+            0.9242,
+            0.994
+          ]
+        },
+        "owner_team": {
+          "hit": 91,
+          "n": 92,
+          "rate": 0.98913,
+          "pct": "98.91%",
+          "wilson95": [
+            0.941,
+            0.9981
+          ]
+        },
+        "group_id": {
+          "hit": 91,
+          "n": 92,
+          "rate": 0.98913,
+          "pct": "98.91%",
+          "wilson95": [
+            0.941,
+            0.9981
+          ]
+        },
+        "exact_all_fields": {
+          "hit": 89,
+          "n": 92,
+          "rate": 0.967391,
+          "pct": "96.74%",
+          "wilson95": [
+            0.9085,
+            0.9888
+          ]
+        }
+      }
+    },
+    "by_problem_type": {
+      "功能缺陷": {
+        "gold_n": 16,
+        "pred_n": 16,
+        "hits": 16,
+        "recall": {
+          "hit": 16,
+          "n": 16,
+          "rate": 1.0,
+          "pct": "100.00%",
+          "wilson95": [
+            0.8064,
+            1.0
+          ]
+        },
+        "precision": {
+          "hit": 16,
+          "n": 16,
+          "rate": 1.0,
+          "pct": "100.00%",
+          "wilson95": [
+            0.8064,
+            1.0
+          ]
+        }
+      },
+      "性能与稳定性": {
+        "gold_n": 12,
+        "pred_n": 12,
+        "hits": 12,
+        "recall": {
+          "hit": 12,
+          "n": 12,
+          "rate": 1.0,
+          "pct": "100.00%",
+          "wilson95": [
+            0.7575,
+            1.0
+          ]
+        },
+        "precision": {
+          "hit": 12,
+          "n": 12,
+          "rate": 1.0,
+          "pct": "100.00%",
+          "wilson95": [
+            0.7575,
+            1.0
+          ]
+        }
+      },
+      "支付与退款": {
+        "gold_n": 16,
+        "pred_n": 16,
+        "hits": 16,
+        "recall": {
+          "hit": 16,
+          "n": 16,
+          "rate": 1.0,
+          "pct": "100.00%",
+          "wilson95": [
+            0.8064,
+            1.0
+          ]
+        },
+        "precision": {
+          "hit": 16,
+          "n": 16,
+          "rate": 1.0,
+          "pct": "100.00%",
+          "wilson95": [
+            0.8064,
+            1.0
+          ]
+        }
+      },
+      "账号与权限": {
+        "gold_n": 17,
+        "pred_n": 17,
+        "hits": 17,
+        "recall": {
+          "hit": 17,
+          "n": 17,
+          "rate": 1.0,
+          "pct": "100.00%",
+          "wilson95": [
+            0.8157,
+            1.0
+          ]
+        },
+        "precision": {
+          "hit": 17,
+          "n": 17,
+          "rate": 1.0,
+          "pct": "100.00%",
+          "wilson95": [
+            0.8157,
+            1.0
+          ]
+        }
+      },
+      "物流与交付": {
+        "gold_n": 25,
+        "pred_n": 25,
+        "hits": 25,
+        "recall": {
+          "hit": 25,
+          "n": 25,
+          "rate": 1.0,
+          "pct": "100.00%",
+          "wilson95": [
+            0.8668,
+            1.0
+          ]
+        },
+        "precision": {
+          "hit": 25,
+          "n": 25,
+          "rate": 1.0,
+          "pct": "100.00%",
+          "wilson95": [
+            0.8668,
+            1.0
+          ]
+        }
+      },
+      "服务体验": {
+        "gold_n": 11,
+        "pred_n": 11,
+        "hits": 11,
+        "recall": {
+          "hit": 11,
+          "n": 11,
+          "rate": 1.0,
+          "pct": "100.00%",
+          "wilson95": [
+            0.7412,
+            1.0
+          ]
+        },
+        "precision": {
+          "hit": 11,
+          "n": 11,
+          "rate": 1.0,
+          "pct": "100.00%",
+          "wilson95": [
+            0.7412,
+            1.0
+          ]
+        }
+      },
+      "咨询与建议": {
+        "gold_n": 23,
+        "pred_n": 23,
+        "hits": 23,
+        "recall": {
+          "hit": 23,
+          "n": 23,
+          "rate": 1.0,
+          "pct": "100.00%",
+          "wilson95": [
+            0.8569,
+            1.0
+          ]
+        },
+        "precision": {
+          "hit": 23,
+          "n": 23,
+          "rate": 1.0,
+          "pct": "100.00%",
+          "wilson95": [
+            0.8569,
+            1.0
+          ]
+        }
+      }
+    },
+    "confidence": {
+      "min": 0.45,
+      "max": 0.95,
+      "mean": 0.8974,
+      "mean_correct": 0.8993,
+      "mean_wrong": 0.8425
+    },
+    "version": "v1.1-rules.1",
+    "scope": "same-set EVAL-120 deterministic post-rule replay; not a fresh model run",
+    "changed_count": 9,
+    "rule_version": "v1.1-rules.1",
+    "rules": {
+      "R1_PAID_BUT_PENDING_HIGH": {
+        "title": "已支付/已扣款但订单仍待支付 → 高",
+        "reason": "规则R1：原文表明已支付/已扣款但订单仍待支付，按已发生资金损失升级为高风险。",
+        "fields": [
+          "refund_risk"
+        ],
+        "changed_count": 2,
+        "changed_uids": [
+          "CS-002",
+          "SAL-008"
+        ]
+      },
+      "R2_PURE_HOWTO_LOW": {
+        "title": "只问操作方法/入口、没有资金损失 → 低",
+        "reason": "规则R2：原文只是询问操作入口/方法，且无实际扣款或资金损失，降为低风险。",
+        "fields": [
+          "refund_risk"
+        ],
+        "changed_count": 2,
+        "changed_uids": [
+          "COM-005",
+          "COM-015"
+        ]
+      },
+      "R3_SERVICE_ONLY_LOW": {
+        "title": "主诉为服务承诺未兑现、无资金诉求 → 低",
+        "reason": "规则R3：主诉为服务承诺未兑现，未见退款/赔偿等资金诉求，按低风险处理。",
+        "fields": [
+          "refund_risk"
+        ],
+        "changed_count": 1,
+        "changed_uids": [
+          "SAL-015"
+        ]
+      },
+      "R4_MEMBER_PRICE_MEDIUM": {
+        "title": "续费后专属价/会员价未显示且与普通用户同价 → 中",
+        "reason": "规则R4：续费后专属价/会员价未显示且与普通用户同价，属于金额权益争议，上调为中风险。",
+        "fields": [
+          "refund_risk"
+        ],
+        "changed_count": 1,
+        "changed_uids": [
+          "APP-027"
+        ]
+      },
+      "R5_PROMISED_GIFT_MEDIUM": {
+        "title": "承诺赠品未兑现、无明确退款诉求 → 中",
+        "reason": "规则R5：承诺的赠品未兑现且无明确退款诉求，属于交付/权益争议，上调为中风险。",
+        "fields": [
+          "refund_risk"
+        ],
+        "changed_count": 1,
+        "changed_uids": [
+          "APP-028"
+        ]
+      },
+      "R6_FRESH_DELAY_MEDIUM": {
+        "title": "冷鲜/生鲜等易腐商品超时未达 → 中",
+        "reason": "规则R6：冷鲜/生鲜等易腐商品超时未达，存在变质风险，上调为中风险。",
+        "fields": [
+          "refund_risk"
+        ],
+        "changed_count": 1,
+        "changed_uids": [
+          "CS-001"
+        ]
+      },
+      "R7_REFUND_ROUTE_TO_SERVICE": {
+        "title": "主诉是取消订单并退款 → 客服/G19，不按销售合同咨询处理",
+        "reason": "规则R7：主诉是取消订单并退款，销售转述的合同条款不改变主诉，改派客服/退款取消组（G19）。",
+        "fields": [
+          "owner_team",
+          "group_id"
+        ],
+        "changed_count": 1,
+        "changed_uids": [
+          "SAL-025"
+        ]
+      }
+    },
+    "fixed_uids": [
+      "APP-027",
+      "APP-028",
+      "COM-005",
+      "COM-015",
+      "CS-001",
+      "CS-002",
+      "SAL-008",
+      "SAL-015",
+      "SAL-025"
+    ]
+  },
+  "badcase_summary": {
+    "total": 13,
+    "fixed_by_rule_replay": 9,
+    "open_for_adjudication": 4,
+    "open_uids": [
+      "APP-021",
+      "CS-004",
+      "CS-011",
+      "SAL-020"
+    ],
+    "fixed_uids": [
+      "APP-027",
+      "APP-028",
+      "COM-005",
+      "COM-015",
+      "CS-001",
+      "CS-002",
+      "SAL-008",
+      "SAL-015",
+      "SAL-025"
+    ],
+    "by_category": {
+      "边界模糊": 4,
+      "语义误判": 2,
+      "上下文不足": 0,
+      "规则冲突": 3,
+      "归组过粗或过细": 0,
+      "风险漏判": 2,
+      "分派歧义": 2,
+      "格式解析错误": 0,
+      "其他": 0
+    },
+    "by_module": {
+      "退款风险": 11,
+      "责任团队": 2
+    },
+    "dev20_new_conflict": "SAL-D04"
+  },
+  "acceptance": {
+    "baseline": {
+      "problem_type>=0.90": true,
+      "high_risk_recall>=0.90": true,
+      "owner_team>=0.85": true,
+      "group_id>=0.85": true,
+      "timing_saving>=40%": null
+    },
+    "rule_replay": {
+      "problem_type>=0.90": true,
+      "high_risk_recall>=0.90": true,
+      "owner_team>=0.85": true,
+      "group_id>=0.85": true,
+      "timing_saving>=40%": null
+    },
+    "timing": "not_measured_requires_real_human_experiment"
+  },
+  "dev20": {
+    "scope": "DEV-20 out-of-sample rule check, NOT the official EVAL-120 score",
+    "probe_path": "w4\\results\\dev20_dify_v1.0.json",
+    "probe_model_run": "real Dify v1.0 workflow on 2026-12-19; no prompt change",
+    "baseline": {
+      "n": 20,
+      "problem_type": {
+        "hit": 20,
+        "n": 20,
+        "rate": 1.0,
+        "pct": "100.00%",
+        "wilson95": [
+          0.8389,
+          1.0
+        ]
+      },
+      "refund_risk": {
+        "hit": 19,
+        "n": 20,
+        "rate": 0.95,
+        "pct": "95.00%",
+        "wilson95": [
+          0.7639,
+          0.9911
+        ]
+      },
+      "owner_team": {
+        "hit": 20,
+        "n": 20,
+        "rate": 1.0,
+        "pct": "100.00%",
+        "wilson95": [
+          0.8389,
+          1.0
+        ]
+      },
+      "group_id": {
+        "hit": 19,
+        "n": 20,
+        "rate": 0.95,
+        "pct": "95.00%",
+        "wilson95": [
+          0.7639,
+          0.9911
+        ]
+      },
+      "exact_all_fields": {
+        "hit": 19,
+        "n": 20,
+        "rate": 0.95,
+        "pct": "95.00%",
+        "wilson95": [
+          0.7639,
+          0.9911
+        ]
+      },
+      "mismatch_count": 1,
+      "mismatch_uids": [
+        "SAL-D04"
+      ],
+      "risk_confusion": {
+        "labels": [
+          "低",
+          "中",
+          "高"
+        ],
+        "rows": "gold",
+        "cols": "predicted",
+        "matrix": [
+          [
+            14,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            1
+          ],
+          [
+            0,
+            0,
+            3
+          ]
+        ],
+        "unknown_gold": [],
+        "unknown_pred": []
+      },
+      "owner_confusion": {
+        "labels": [
+          "产品",
+          "运营",
+          "客服",
+          "销售",
+          "待确认"
+        ],
+        "rows": "gold",
+        "cols": "predicted",
+        "matrix": [
+          [
+            8,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            11,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "unknown_gold": [],
+        "unknown_pred": []
+      },
+      "high_risk": {
+        "gold_high": 3,
+        "pred_high": 4,
+        "tp": 3,
+        "fp": 1,
+        "fn": 0,
+        "recall": {
+          "hit": 3,
+          "n": 3,
+          "rate": 1.0,
+          "pct": "100.00%",
+          "wilson95": [
+            0.4385,
+            1.0
+          ]
+        },
+        "precision": {
+          "hit": 3,
+          "n": 4,
+          "rate": 0.75,
+          "pct": "75.00%",
+          "wilson95": [
+            0.3006,
+            0.9544
+          ]
+        },
+        "f1": 0.8571,
+        "false_negatives": [],
+        "false_positives": [
+          "SAL-D04"
+        ],
+        "gold_high_not_flagged_for_review": [],
+        "missed_high_not_flagged_for_review": []
+      },
+      "review": {
+        "flagged": 4,
+        "unflagged": 16,
+        "flagged_errors": 1,
+        "flagged_correct": 3,
+        "unflagged_errors": 0,
+        "unflagged_correct": 16,
+        "errors_flagged": [
+          "SAL-D04"
+        ],
+        "errors_unflagged": [],
+        "auto_confirmed_accuracy": {
+          "hit": 16,
+          "n": 16,
+          "rate": 1.0,
+          "pct": "100.00%",
+          "wilson95": [
+            0.8064,
+            1.0
+          ]
+        }
+      },
+      "by_channel": {
+        "客服工单": {
+          "n": 5,
+          "problem_type": {
+            "hit": 5,
+            "n": 5,
+            "rate": 1.0,
+            "pct": "100.00%",
+            "wilson95": [
+              0.5655,
+              1.0
+            ]
+          },
+          "refund_risk": {
+            "hit": 5,
+            "n": 5,
+            "rate": 1.0,
+            "pct": "100.00%",
+            "wilson95": [
+              0.5655,
+              1.0
+            ]
+          },
+          "owner_team": {
+            "hit": 5,
+            "n": 5,
+            "rate": 1.0,
+            "pct": "100.00%",
+            "wilson95": [
+              0.5655,
+              1.0
+            ]
+          },
+          "group_id": {
+            "hit": 5,
+            "n": 5,
+            "rate": 1.0,
+            "pct": "100.00%",
+            "wilson95": [
+              0.5655,
+              1.0
+            ]
+          },
+          "exact_all_fields": {
+            "hit": 5,
+            "n": 5,
+            "rate": 1.0,
+            "pct": "100.00%",
+            "wilson95": [
+              0.5655,
+              1.0
+            ]
+          }
+        },
+        "应用商店评论": {
+          "n": 5,
+          "problem_type": {
+            "hit": 5,
+            "n": 5,
+            "rate": 1.0,
+            "pct": "100.00%",
+            "wilson95": [
+              0.5655,
+              1.0
+            ]
+          },
+          "refund_risk": {
+            "hit": 5,
+            "n": 5,
+            "rate": 1.0,
+            "pct": "100.00%",
+            "wilson95": [
+              0.5655,
+              1.0
+            ]
+          },
+          "owner_team": {
+            "hit": 5,
+            "n": 5,
+            "rate": 1.0,
+            "pct": "100.00%",
+            "wilson95": [
+              0.5655,
+              1.0
+            ]
+          },
+          "group_id": {
+            "hit": 5,
+            "n": 5,
+            "rate": 1.0,
+            "pct": "100.00%",
+            "wilson95": [
+              0.5655,
+              1.0
+            ]
+          },
+          "exact_all_fields": {
+            "hit": 5,
+            "n": 5,
+            "rate": 1.0,
+            "pct": "100.00%",
+            "wilson95": [
+              0.5655,
+              1.0
+            ]
+          }
+        },
+        "社群问卷": {
+          "n": 5,
+          "problem_type": {
+            "hit": 5,
+            "n": 5,
+            "rate": 1.0,
+            "pct": "100.00%",
+            "wilson95": [
+              0.5655,
+              1.0
+            ]
+          },
+          "refund_risk": {
+            "hit": 5,
+            "n": 5,
+            "rate": 1.0,
+            "pct": "100.00%",
+            "wilson95": [
+              0.5655,
+              1.0
+            ]
+          },
+          "owner_team": {
+            "hit": 5,
+            "n": 5,
+            "rate": 1.0,
+            "pct": "100.00%",
+            "wilson95": [
+              0.5655,
+              1.0
+            ]
+          },
+          "group_id": {
+            "hit": 5,
+            "n": 5,
+            "rate": 1.0,
+            "pct": "100.00%",
+            "wilson95": [
+              0.5655,
+              1.0
+            ]
+          },
+          "exact_all_fields": {
+            "hit": 5,
+            "n": 5,
+            "rate": 1.0,
+            "pct": "100.00%",
+            "wilson95": [
+              0.5655,
+              1.0
+            ]
+          }
+        },
+        "销售/客户成功": {
+          "n": 5,
+          "problem_type": {
+            "hit": 5,
+            "n": 5,
+            "rate": 1.0,
+            "pct": "100.00%",
+            "wilson95": [
+              0.5655,
+              1.0
+            ]
+          },
+          "refund_risk": {
+            "hit": 4,
+            "n": 5,
+            "rate": 0.8,
+            "pct": "80.00%",
+            "wilson95": [
+              0.3755,
+              0.9638
+            ]
+          },
+          "owner_team": {
+            "hit": 5,
+            "n": 5,
+            "rate": 1.0,
+            "pct": "100.00%",
+            "wilson95": [
+              0.5655,
+              1.0
+            ]
+          },
+          "group_id": {
+            "hit": 4,
+            "n": 5,
+            "rate": 0.8,
+            "pct": "80.00%",
+            "wilson95": [
+              0.3755,
+              0.9638
+            ]
+          },
+          "exact_all_fields": {
+            "hit": 4,
+            "n": 5,
+            "rate": 0.8,
+            "pct": "80.00%",
+            "wilson95": [
+              0.3755,
+              0.9638
+            ]
+          }
+        }
+      },
+      "by_edge": {
+        "是": {
+          "n": 4,
+          "problem_type": {
+            "hit": 4,
+            "n": 4,
+            "rate": 1.0,
+            "pct": "100.00%",
+            "wilson95": [
+              0.5101,
+              1.0
+            ]
+          },
+          "refund_risk": {
+            "hit": 4,
+            "n": 4,
+            "rate": 1.0,
+            "pct": "100.00%",
+            "wilson95": [
+              0.5101,
+              1.0
+            ]
+          },
+          "owner_team": {
+            "hit": 4,
+            "n": 4,
+            "rate": 1.0,
+            "pct": "100.00%",
+            "wilson95": [
+              0.5101,
+              1.0
+            ]
+          },
+          "group_id": {
+            "hit": 4,
+            "n": 4,
+            "rate": 1.0,
+            "pct": "100.00%",
+            "wilson95": [
+              0.5101,
+              1.0
+            ]
+          },
+          "exact_all_fields": {
+            "hit": 4,
+            "n": 4,
+            "rate": 1.0,
+            "pct": "100.00%",
+            "wilson95": [
+              0.5101,
+              1.0
+            ]
+          }
+        },
+        "否": {
+          "n": 16,
+          "problem_type": {
+            "hit": 16,
+            "n": 16,
+            "rate": 1.0,
+            "pct": "100.00%",
+            "wilson95": [
+              0.8064,
+              1.0
+            ]
+          },
+          "refund_risk": {
+            "hit": 15,
+            "n": 16,
+            "rate": 0.9375,
+            "pct": "93.75%",
+            "wilson95": [
+              0.7167,
+              0.9889
+            ]
+          },
+          "owner_team": {
+            "hit": 16,
+            "n": 16,
+            "rate": 1.0,
+            "pct": "100.00%",
+            "wilson95": [
+              0.8064,
+              1.0
+            ]
+          },
+          "group_id": {
+            "hit": 15,
+            "n": 16,
+            "rate": 0.9375,
+            "pct": "93.75%",
+            "wilson95": [
+              0.7167,
+              0.9889
+            ]
+          },
+          "exact_all_fields": {
+            "hit": 15,
+            "n": 16,
+            "rate": 0.9375,
+            "pct": "93.75%",
+            "wilson95": [
+              0.7167,
+              0.9889
+            ]
+          }
+        }
+      },
+      "by_problem_type": {
+        "功能缺陷": {
+          "gold_n": 2,
+          "pred_n": 2,
+          "hits": 2,
+          "recall": {
+            "hit": 2,
+            "n": 2,
+            "rate": 1.0,
+            "pct": "100.00%",
+            "wilson95": [
+              0.3424,
+              1.0
+            ]
+          },
+          "precision": {
+            "hit": 2,
+            "n": 2,
+            "rate": 1.0,
+            "pct": "100.00%",
+            "wilson95": [
+              0.3424,
+              1.0
+            ]
+          }
+        },
+        "性能与稳定性": {
+          "gold_n": 1,
+          "pred_n": 1,
+          "hits": 1,
+          "recall": {
+            "hit": 1,
+            "n": 1,
+            "rate": 1.0,
+            "pct": "100.00%",
+            "wilson95": [
+              0.2065,
+              1.0
+            ]
+          },
+          "precision": {
+            "hit": 1,
+            "n": 1,
+            "rate": 1.0,
+            "pct": "100.00%",
+            "wilson95": [
+              0.2065,
+              1.0
+            ]
+          }
+        },
+        "支付与退款": {
+          "gold_n": 4,
+          "pred_n": 4,
+          "hits": 4,
+          "recall": {
+            "hit": 4,
+            "n": 4,
+            "rate": 1.0,
+            "pct": "100.00%",
+            "wilson95": [
+              0.5101,
+              1.0
+            ]
+          },
+          "precision": {
+            "hit": 4,
+            "n": 4,
+            "rate": 1.0,
+            "pct": "100.00%",
+            "wilson95": [
+              0.5101,
+              1.0
+            ]
+          }
+        },
+        "账号与权限": {
+          "gold_n": 3,
+          "pred_n": 3,
+          "hits": 3,
+          "recall": {
+            "hit": 3,
+            "n": 3,
+            "rate": 1.0,
+            "pct": "100.00%",
+            "wilson95": [
+              0.4385,
+              1.0
+            ]
+          },
+          "precision": {
+            "hit": 3,
+            "n": 3,
+            "rate": 1.0,
+            "pct": "100.00%",
+            "wilson95": [
+              0.4385,
+              1.0
+            ]
+          }
+        },
+        "物流与交付": {
+          "gold_n": 2,
+          "pred_n": 2,
+          "hits": 2,
+          "recall": {
+            "hit": 2,
+            "n": 2,
+            "rate": 1.0,
+            "pct": "100.00%",
+            "wilson95": [
+              0.3424,
+              1.0
+            ]
+          },
+          "precision": {
+            "hit": 2,
+            "n": 2,
+            "rate": 1.0,
+            "pct": "100.00%",
+            "wilson95": [
+              0.3424,
+              1.0
+            ]
+          }
+        },
+        "服务体验": {
+          "gold_n": 3,
+          "pred_n": 3,
+          "hits": 3,
+          "recall": {
+            "hit": 3,
+            "n": 3,
+            "rate": 1.0,
+            "pct": "100.00%",
+            "wilson95": [
+              0.4385,
+              1.0
+            ]
+          },
+          "precision": {
+            "hit": 3,
+            "n": 3,
+            "rate": 1.0,
+            "pct": "100.00%",
+            "wilson95": [
+              0.4385,
+              1.0
+            ]
+          }
+        },
+        "咨询与建议": {
+          "gold_n": 5,
+          "pred_n": 5,
+          "hits": 5,
+          "recall": {
+            "hit": 5,
+            "n": 5,
+            "rate": 1.0,
+            "pct": "100.00%",
+            "wilson95": [
+              0.5655,
+              1.0
+            ]
+          },
+          "precision": {
+            "hit": 5,
+            "n": 5,
+            "rate": 1.0,
+            "pct": "100.00%",
+            "wilson95": [
+              0.5655,
+              1.0
+            ]
+          }
+        }
+      },
+      "confidence": {
+        "min": 0.8,
+        "max": 0.96,
+        "mean": 0.9115,
+        "mean_correct": 0.9174,
+        "mean_wrong": 0.8
+      }
+    },
+    "after_rule_replay": {
+      "n": 20,
+      "problem_type": {
+        "hit": 20,
+        "n": 20,
+        "rate": 1.0,
+        "pct": "100.00%",
+        "wilson95": [
+          0.8389,
+          1.0
+        ]
+      },
+      "refund_risk": {
+        "hit": 19,
+        "n": 20,
+        "rate": 0.95,
+        "pct": "95.00%",
+        "wilson95": [
+          0.7639,
+          0.9911
+        ]
+      },
+      "owner_team": {
+        "hit": 20,
+        "n": 20,
+        "rate": 1.0,
+        "pct": "100.00%",
+        "wilson95": [
+          0.8389,
+          1.0
+        ]
+      },
+      "group_id": {
+        "hit": 19,
+        "n": 20,
+        "rate": 0.95,
+        "pct": "95.00%",
+        "wilson95": [
+          0.7639,
+          0.9911
+        ]
+      },
+      "exact_all_fields": {
+        "hit": 19,
+        "n": 20,
+        "rate": 0.95,
+        "pct": "95.00%",
+        "wilson95": [
+          0.7639,
+          0.9911
+        ]
+      },
+      "mismatch_count": 1,
+      "mismatch_uids": [
+        "SAL-D04"
+      ],
+      "risk_confusion": {
+        "labels": [
+          "低",
+          "中",
+          "高"
+        ],
+        "rows": "gold",
+        "cols": "predicted",
+        "matrix": [
+          [
+            14,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            1
+          ],
+          [
+            0,
+            0,
+            3
+          ]
+        ],
+        "unknown_gold": [],
+        "unknown_pred": []
+      },
+      "owner_confusion": {
+        "labels": [
+          "产品",
+          "运营",
+          "客服",
+          "销售",
+          "待确认"
+        ],
+        "rows": "gold",
+        "cols": "predicted",
+        "matrix": [
+          [
+            8,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            11,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "unknown_gold": [],
+        "unknown_pred": []
+      },
+      "high_risk": {
+        "gold_high": 3,
+        "pred_high": 4,
+        "tp": 3,
+        "fp": 1,
+        "fn": 0,
+        "recall": {
+          "hit": 3,
+          "n": 3,
+          "rate": 1.0,
+          "pct": "100.00%",
+          "wilson95": [
+            0.4385,
+            1.0
+          ]
+        },
+        "precision": {
+          "hit": 3,
+          "n": 4,
+          "rate": 0.75,
+          "pct": "75.00%",
+          "wilson95": [
+            0.3006,
+            0.9544
+          ]
+        },
+        "f1": 0.8571,
+        "false_negatives": [],
+        "false_positives": [
+          "SAL-D04"
+        ],
+        "gold_high_not_flagged_for_review": [],
+        "missed_high_not_flagged_for_review": []
+      },
+      "review": {
+        "flagged": 4,
+        "unflagged": 16,
+        "flagged_errors": 1,
+        "flagged_correct": 3,
+        "unflagged_errors": 0,
+        "unflagged_correct": 16,
+        "errors_flagged": [
+          "SAL-D04"
+        ],
+        "errors_unflagged": [],
+        "auto_confirmed_accuracy": {
+          "hit": 16,
+          "n": 16,
+          "rate": 1.0,
+          "pct": "100.00%",
+          "wilson95": [
+            0.8064,
+            1.0
+          ]
+        }
+      },
+      "by_channel": {
+        "客服工单": {
+          "n": 5,
+          "problem_type": {
+            "hit": 5,
+            "n": 5,
+            "rate": 1.0,
+            "pct": "100.00%",
+            "wilson95": [
+              0.5655,
+              1.0
+            ]
+          },
+          "refund_risk": {
+            "hit": 5,
+            "n": 5,
+            "rate": 1.0,
+            "pct": "100.00%",
+            "wilson95": [
+              0.5655,
+              1.0
+            ]
+          },
+          "owner_team": {
+            "hit": 5,
+            "n": 5,
+            "rate": 1.0,
+            "pct": "100.00%",
+            "wilson95": [
+              0.5655,
+              1.0
+            ]
+          },
+          "group_id": {
+            "hit": 5,
+            "n": 5,
+            "rate": 1.0,
+            "pct": "100.00%",
+            "wilson95": [
+              0.5655,
+              1.0
+            ]
+          },
+          "exact_all_fields": {
+            "hit": 5,
+            "n": 5,
+            "rate": 1.0,
+            "pct": "100.00%",
+            "wilson95": [
+              0.5655,
+              1.0
+            ]
+          }
+        },
+        "应用商店评论": {
+          "n": 5,
+          "problem_type": {
+            "hit": 5,
+            "n": 5,
+            "rate": 1.0,
+            "pct": "100.00%",
+            "wilson95": [
+              0.5655,
+              1.0
+            ]
+          },
+          "refund_risk": {
+            "hit": 5,
+            "n": 5,
+            "rate": 1.0,
+            "pct": "100.00%",
+            "wilson95": [
+              0.5655,
+              1.0
+            ]
+          },
+          "owner_team": {
+            "hit": 5,
+            "n": 5,
+            "rate": 1.0,
+            "pct": "100.00%",
+            "wilson95": [
+              0.5655,
+              1.0
+            ]
+          },
+          "group_id": {
+            "hit": 5,
+            "n": 5,
+            "rate": 1.0,
+            "pct": "100.00%",
+            "wilson95": [
+              0.5655,
+              1.0
+            ]
+          },
+          "exact_all_fields": {
+            "hit": 5,
+            "n": 5,
+            "rate": 1.0,
+            "pct": "100.00%",
+            "wilson95": [
+              0.5655,
+              1.0
+            ]
+          }
+        },
+        "社群问卷": {
+          "n": 5,
+          "problem_type": {
+            "hit": 5,
+            "n": 5,
+            "rate": 1.0,
+            "pct": "100.00%",
+            "wilson95": [
+              0.5655,
+              1.0
+            ]
+          },
+          "refund_risk": {
+            "hit": 5,
+            "n": 5,
+            "rate": 1.0,
+            "pct": "100.00%",
+            "wilson95": [
+              0.5655,
+              1.0
+            ]
+          },
+          "owner_team": {
+            "hit": 5,
+            "n": 5,
+            "rate": 1.0,
+            "pct": "100.00%",
+            "wilson95": [
+              0.5655,
+              1.0
+            ]
+          },
+          "group_id": {
+            "hit": 5,
+            "n": 5,
+            "rate": 1.0,
+            "pct": "100.00%",
+            "wilson95": [
+              0.5655,
+              1.0
+            ]
+          },
+          "exact_all_fields": {
+            "hit": 5,
+            "n": 5,
+            "rate": 1.0,
+            "pct": "100.00%",
+            "wilson95": [
+              0.5655,
+              1.0
+            ]
+          }
+        },
+        "销售/客户成功": {
+          "n": 5,
+          "problem_type": {
+            "hit": 5,
+            "n": 5,
+            "rate": 1.0,
+            "pct": "100.00%",
+            "wilson95": [
+              0.5655,
+              1.0
+            ]
+          },
+          "refund_risk": {
+            "hit": 4,
+            "n": 5,
+            "rate": 0.8,
+            "pct": "80.00%",
+            "wilson95": [
+              0.3755,
+              0.9638
+            ]
+          },
+          "owner_team": {
+            "hit": 5,
+            "n": 5,
+            "rate": 1.0,
+            "pct": "100.00%",
+            "wilson95": [
+              0.5655,
+              1.0
+            ]
+          },
+          "group_id": {
+            "hit": 4,
+            "n": 5,
+            "rate": 0.8,
+            "pct": "80.00%",
+            "wilson95": [
+              0.3755,
+              0.9638
+            ]
+          },
+          "exact_all_fields": {
+            "hit": 4,
+            "n": 5,
+            "rate": 0.8,
+            "pct": "80.00%",
+            "wilson95": [
+              0.3755,
+              0.9638
+            ]
+          }
+        }
+      },
+      "by_edge": {
+        "是": {
+          "n": 4,
+          "problem_type": {
+            "hit": 4,
+            "n": 4,
+            "rate": 1.0,
+            "pct": "100.00%",
+            "wilson95": [
+              0.5101,
+              1.0
+            ]
+          },
+          "refund_risk": {
+            "hit": 4,
+            "n": 4,
+            "rate": 1.0,
+            "pct": "100.00%",
+            "wilson95": [
+              0.5101,
+              1.0
+            ]
+          },
+          "owner_team": {
+            "hit": 4,
+            "n": 4,
+            "rate": 1.0,
+            "pct": "100.00%",
+            "wilson95": [
+              0.5101,
+              1.0
+            ]
+          },
+          "group_id": {
+            "hit": 4,
+            "n": 4,
+            "rate": 1.0,
+            "pct": "100.00%",
+            "wilson95": [
+              0.5101,
+              1.0
+            ]
+          },
+          "exact_all_fields": {
+            "hit": 4,
+            "n": 4,
+            "rate": 1.0,
+            "pct": "100.00%",
+            "wilson95": [
+              0.5101,
+              1.0
+            ]
+          }
+        },
+        "否": {
+          "n": 16,
+          "problem_type": {
+            "hit": 16,
+            "n": 16,
+            "rate": 1.0,
+            "pct": "100.00%",
+            "wilson95": [
+              0.8064,
+              1.0
+            ]
+          },
+          "refund_risk": {
+            "hit": 15,
+            "n": 16,
+            "rate": 0.9375,
+            "pct": "93.75%",
+            "wilson95": [
+              0.7167,
+              0.9889
+            ]
+          },
+          "owner_team": {
+            "hit": 16,
+            "n": 16,
+            "rate": 1.0,
+            "pct": "100.00%",
+            "wilson95": [
+              0.8064,
+              1.0
+            ]
+          },
+          "group_id": {
+            "hit": 15,
+            "n": 16,
+            "rate": 0.9375,
+            "pct": "93.75%",
+            "wilson95": [
+              0.7167,
+              0.9889
+            ]
+          },
+          "exact_all_fields": {
+            "hit": 15,
+            "n": 16,
+            "rate": 0.9375,
+            "pct": "93.75%",
+            "wilson95": [
+              0.7167,
+              0.9889
+            ]
+          }
+        }
+      },
+      "by_problem_type": {
+        "功能缺陷": {
+          "gold_n": 2,
+          "pred_n": 2,
+          "hits": 2,
+          "recall": {
+            "hit": 2,
+            "n": 2,
+            "rate": 1.0,
+            "pct": "100.00%",
+            "wilson95": [
+              0.3424,
+              1.0
+            ]
+          },
+          "precision": {
+            "hit": 2,
+            "n": 2,
+            "rate": 1.0,
+            "pct": "100.00%",
+            "wilson95": [
+              0.3424,
+              1.0
+            ]
+          }
+        },
+        "性能与稳定性": {
+          "gold_n": 1,
+          "pred_n": 1,
+          "hits": 1,
+          "recall": {
+            "hit": 1,
+            "n": 1,
+            "rate": 1.0,
+            "pct": "100.00%",
+            "wilson95": [
+              0.2065,
+              1.0
+            ]
+          },
+          "precision": {
+            "hit": 1,
+            "n": 1,
+            "rate": 1.0,
+            "pct": "100.00%",
+            "wilson95": [
+              0.2065,
+              1.0
+            ]
+          }
+        },
+        "支付与退款": {
+          "gold_n": 4,
+          "pred_n": 4,
+          "hits": 4,
+          "recall": {
+            "hit": 4,
+            "n": 4,
+            "rate": 1.0,
+            "pct": "100.00%",
+            "wilson95": [
+              0.5101,
+              1.0
+            ]
+          },
+          "precision": {
+            "hit": 4,
+            "n": 4,
+            "rate": 1.0,
+            "pct": "100.00%",
+            "wilson95": [
+              0.5101,
+              1.0
+            ]
+          }
+        },
+        "账号与权限": {
+          "gold_n": 3,
+          "pred_n": 3,
+          "hits": 3,
+          "recall": {
+            "hit": 3,
+            "n": 3,
+            "rate": 1.0,
+            "pct": "100.00%",
+            "wilson95": [
+              0.4385,
+              1.0
+            ]
+          },
+          "precision": {
+            "hit": 3,
+            "n": 3,
+            "rate": 1.0,
+            "pct": "100.00%",
+            "wilson95": [
+              0.4385,
+              1.0
+            ]
+          }
+        },
+        "物流与交付": {
+          "gold_n": 2,
+          "pred_n": 2,
+          "hits": 2,
+          "recall": {
+            "hit": 2,
+            "n": 2,
+            "rate": 1.0,
+            "pct": "100.00%",
+            "wilson95": [
+              0.3424,
+              1.0
+            ]
+          },
+          "precision": {
+            "hit": 2,
+            "n": 2,
+            "rate": 1.0,
+            "pct": "100.00%",
+            "wilson95": [
+              0.3424,
+              1.0
+            ]
+          }
+        },
+        "服务体验": {
+          "gold_n": 3,
+          "pred_n": 3,
+          "hits": 3,
+          "recall": {
+            "hit": 3,
+            "n": 3,
+            "rate": 1.0,
+            "pct": "100.00%",
+            "wilson95": [
+              0.4385,
+              1.0
+            ]
+          },
+          "precision": {
+            "hit": 3,
+            "n": 3,
+            "rate": 1.0,
+            "pct": "100.00%",
+            "wilson95": [
+              0.4385,
+              1.0
+            ]
+          }
+        },
+        "咨询与建议": {
+          "gold_n": 5,
+          "pred_n": 5,
+          "hits": 5,
+          "recall": {
+            "hit": 5,
+            "n": 5,
+            "rate": 1.0,
+            "pct": "100.00%",
+            "wilson95": [
+              0.5655,
+              1.0
+            ]
+          },
+          "precision": {
+            "hit": 5,
+            "n": 5,
+            "rate": 1.0,
+            "pct": "100.00%",
+            "wilson95": [
+              0.5655,
+              1.0
+            ]
+          }
+        }
+      },
+      "confidence": {
+        "min": 0.8,
+        "max": 0.96,
+        "mean": 0.9115,
+        "mean_correct": 0.9174,
+        "mean_wrong": 0.8
+      }
+    },
+    "details": [
+      {
+        "uid": "APP-D01",
+        "baseline_diff": [],
+        "after_diff": [],
+        "rules": [],
+        "rule_changes": [],
+        "baseline_needs_review": false,
+        "after_needs_review": false,
+        "confidence": 0.92,
+        "review_reasons": []
+      },
+      {
+        "uid": "APP-D02",
+        "baseline_diff": [],
+        "after_diff": [],
+        "rules": [],
+        "rule_changes": [],
+        "baseline_needs_review": false,
+        "after_needs_review": false,
+        "confidence": 0.9,
+        "review_reasons": []
+      },
+      {
+        "uid": "APP-D03",
+        "baseline_diff": [],
+        "after_diff": [],
+        "rules": [],
+        "rule_changes": [],
+        "baseline_needs_review": false,
+        "after_needs_review": false,
+        "confidence": 0.93,
+        "review_reasons": []
+      },
+      {
+        "uid": "APP-D04",
+        "baseline_diff": [],
+        "after_diff": [],
+        "rules": [],
+        "rule_changes": [],
+        "baseline_needs_review": false,
+        "after_needs_review": false,
+        "confidence": 0.92,
+        "review_reasons": []
+      },
+      {
+        "uid": "APP-D05",
+        "baseline_diff": [],
+        "after_diff": [],
+        "rules": [],
+        "rule_changes": [],
+        "baseline_needs_review": true,
+        "after_needs_review": true,
+        "confidence": 0.96,
+        "review_reasons": [
+          "模型标记需人工复核",
+          "已明确提出退款",
+          "高风险退款必须先人工复核"
+        ]
+      },
+      {
+        "uid": "CS-D01",
+        "baseline_diff": [],
+        "after_diff": [],
+        "rules": [],
+        "rule_changes": [],
+        "baseline_needs_review": false,
+        "after_needs_review": false,
+        "confidence": 0.93,
+        "review_reasons": []
+      },
+      {
+        "uid": "CS-D02",
+        "baseline_diff": [],
+        "after_diff": [],
+        "rules": [],
+        "rule_changes": [],
+        "baseline_needs_review": false,
+        "after_needs_review": false,
+        "confidence": 0.88,
+        "review_reasons": []
+      },
+      {
+        "uid": "CS-D03",
+        "baseline_diff": [],
+        "after_diff": [],
+        "rules": [],
+        "rule_changes": [],
+        "baseline_needs_review": false,
+        "after_needs_review": false,
+        "confidence": 0.93,
+        "review_reasons": []
+      },
+      {
+        "uid": "CS-D04",
+        "baseline_diff": [],
+        "after_diff": [],
+        "rules": [],
+        "rule_changes": [],
+        "baseline_needs_review": false,
+        "after_needs_review": false,
+        "confidence": 0.94,
+        "review_reasons": []
+      },
+      {
+        "uid": "CS-D05",
+        "baseline_diff": [],
+        "after_diff": [],
+        "rules": [],
+        "rule_changes": [],
+        "baseline_needs_review": false,
+        "after_needs_review": false,
+        "confidence": 0.94,
+        "review_reasons": []
+      },
+      {
+        "uid": "COM-D01",
+        "baseline_diff": [],
+        "after_diff": [],
+        "rules": [],
+        "rule_changes": [],
+        "baseline_needs_review": false,
+        "after_needs_review": false,
+        "confidence": 0.92,
+        "review_reasons": []
+      },
+      {
+        "uid": "COM-D02",
+        "baseline_diff": [],
+        "after_diff": [],
+        "rules": [],
+        "rule_changes": [],
+        "baseline_needs_review": false,
+        "after_needs_review": false,
+        "confidence": 0.93,
+        "review_reasons": []
+      },
+      {
+        "uid": "COM-D03",
+        "baseline_diff": [],
+        "after_diff": [],
+        "rules": [],
+        "rule_changes": [],
+        "baseline_needs_review": false,
+        "after_needs_review": false,
+        "confidence": 0.91,
+        "review_reasons": []
+      },
+      {
+        "uid": "COM-D04",
+        "baseline_diff": [],
+        "after_diff": [],
+        "rules": [],
+        "rule_changes": [],
+        "baseline_needs_review": false,
+        "after_needs_review": false,
+        "confidence": 0.88,
+        "review_reasons": []
+      },
+      {
+        "uid": "COM-D05",
+        "baseline_diff": [],
+        "after_diff": [],
+        "rules": [],
+        "rule_changes": [],
+        "baseline_needs_review": true,
+        "after_needs_review": true,
+        "confidence": 0.95,
+        "review_reasons": [
+          "模型标记需人工复核",
+          "已明确提出退款",
+          "高风险退款必须先人工复核"
+        ]
+      },
+      {
+        "uid": "SAL-D01",
+        "baseline_diff": [],
+        "after_diff": [],
+        "rules": [],
+        "rule_changes": [],
+        "baseline_needs_review": true,
+        "after_needs_review": true,
+        "confidence": 0.93,
+        "review_reasons": [
+          "模型标记需人工复核",
+          "已明确提出退款",
+          "已发生重复扣款资金损失",
+          "高风险退款必须先人工复核"
+        ]
+      },
+      {
+        "uid": "SAL-D02",
+        "baseline_diff": [],
+        "after_diff": [],
+        "rules": [],
+        "rule_changes": [],
+        "baseline_needs_review": false,
+        "after_needs_review": false,
+        "confidence": 0.88,
+        "review_reasons": []
+      },
+      {
+        "uid": "SAL-D03",
+        "baseline_diff": [],
+        "after_diff": [],
+        "rules": [],
+        "rule_changes": [],
+        "baseline_needs_review": false,
+        "after_needs_review": false,
+        "confidence": 0.86,
+        "review_reasons": []
+      },
+      {
+        "uid": "SAL-D04",
+        "baseline_diff": [
+          "refund_risk",
+          "group_id"
+        ],
+        "after_diff": [
+          "refund_risk",
+          "group_id"
+        ],
+        "rules": [],
+        "rule_changes": [],
+        "baseline_needs_review": true,
+        "after_needs_review": true,
+        "confidence": 0.8,
+        "review_reasons": [
+          "模型标记需人工复核",
+          "已明确要求更换变质商品，可能转为退款或补发，需要人工复核",
+          "高风险退款必须先人工复核"
+        ]
+      },
+      {
+        "uid": "SAL-D05",
+        "baseline_diff": [],
+        "after_diff": [],
+        "rules": [],
+        "rule_changes": [],
+        "baseline_needs_review": false,
+        "after_needs_review": false,
+        "confidence": 0.92,
+        "review_reasons": []
+      }
+    ],
+    "latency": {
+      "request_count": 20,
+      "successes": 20,
+      "failed": 0,
+      "sum_request_latency_seconds": 56.73,
+      "mean_seconds": 2.837,
+      "median_seconds": 2.495,
+      "min_seconds": 1.78,
+      "max_seconds": 7.49,
+      "wall_seconds": 56.0,
+      "started_at_utc": "2026-12-19T10:13:00Z",
+      "finished_at_utc": "2026-12-19T10:13:56Z"
+    }
+  },
+  "replay_changes": [
+    {
+      "uid": "APP-027",
+      "channel": "应用商店评论",
+      "baseline": {
+        "problem_type": "账号与权限",
+        "refund_risk": "低",
+        "owner_team": "客服",
+        "group_id": "G14"
+      },
+      "after": {
+        "problem_type": "账号与权限",
+        "refund_risk": "中",
+        "owner_team": "客服",
+        "group_id": "G14"
+      },
+      "gold": {
+        "problem_type": "账号与权限",
+        "refund_risk": "中",
+        "owner_team": "客服",
+        "group_id": "G14"
+      },
+      "rule_ids": [
+        "R4_MEMBER_PRICE_MEDIUM"
+      ],
+      "rule_changes": [
+        {
+          "rule_id": "R4_MEMBER_PRICE_MEDIUM",
+          "field": "refund_risk",
+          "old": "低",
+          "new": "中"
+        }
+      ],
+      "rule_reasons": [
+        "规则R4：续费后专属价/会员价未显示且与普通用户同价，属于金额权益争议，上调为中风险。"
+      ],
+      "baseline_needs_review": false,
+      "after_needs_review": true
+    },
+    {
+      "uid": "APP-028",
+      "channel": "应用商店评论",
+      "baseline": {
+        "problem_type": "物流与交付",
+        "refund_risk": "低",
+        "owner_team": "客服",
+        "group_id": "G06"
+      },
+      "after": {
+        "problem_type": "物流与交付",
+        "refund_risk": "中",
+        "owner_team": "客服",
+        "group_id": "G06"
+      },
+      "gold": {
+        "problem_type": "物流与交付",
+        "refund_risk": "中",
+        "owner_team": "客服",
+        "group_id": "G06"
+      },
+      "rule_ids": [
+        "R5_PROMISED_GIFT_MEDIUM"
+      ],
+      "rule_changes": [
+        {
+          "rule_id": "R5_PROMISED_GIFT_MEDIUM",
+          "field": "refund_risk",
+          "old": "低",
+          "new": "中"
+        }
+      ],
+      "rule_reasons": [
+        "规则R5：承诺的赠品未兑现且无明确退款诉求，属于交付/权益争议，上调为中风险。"
+      ],
+      "baseline_needs_review": false,
+      "after_needs_review": true
+    },
+    {
+      "uid": "CS-001",
+      "channel": "客服工单",
+      "baseline": {
+        "problem_type": "物流与交付",
+        "refund_risk": "低",
+        "owner_team": "客服",
+        "group_id": "G05"
+      },
+      "after": {
+        "problem_type": "物流与交付",
+        "refund_risk": "中",
+        "owner_team": "客服",
+        "group_id": "G05"
+      },
+      "gold": {
+        "problem_type": "物流与交付",
+        "refund_risk": "中",
+        "owner_team": "客服",
+        "group_id": "G05"
+      },
+      "rule_ids": [
+        "R6_FRESH_DELAY_MEDIUM"
+      ],
+      "rule_changes": [
+        {
+          "rule_id": "R6_FRESH_DELAY_MEDIUM",
+          "field": "refund_risk",
+          "old": "低",
+          "new": "中"
+        }
+      ],
+      "rule_reasons": [
+        "规则R6：冷鲜/生鲜等易腐商品超时未达，存在变质风险，上调为中风险。"
+      ],
+      "baseline_needs_review": false,
+      "after_needs_review": true
+    },
+    {
+      "uid": "CS-002",
+      "channel": "客服工单",
+      "baseline": {
+        "problem_type": "支付与退款",
+        "refund_risk": "中",
+        "owner_team": "客服",
+        "group_id": "G02"
+      },
+      "after": {
+        "problem_type": "支付与退款",
+        "refund_risk": "高",
+        "owner_team": "客服",
+        "group_id": "G02"
+      },
+      "gold": {
+        "problem_type": "支付与退款",
+        "refund_risk": "高",
+        "owner_team": "客服",
+        "group_id": "G02"
+      },
+      "rule_ids": [
+        "R1_PAID_BUT_PENDING_HIGH"
+      ],
+      "rule_changes": [
+        {
+          "rule_id": "R1_PAID_BUT_PENDING_HIGH",
+          "field": "refund_risk",
+          "old": "中",
+          "new": "高"
+        }
+      ],
+      "rule_reasons": [
+        "规则R1：原文表明已支付/已扣款但订单仍待支付，按已发生资金损失升级为高风险。"
+      ],
+      "baseline_needs_review": false,
+      "after_needs_review": true
+    },
+    {
+      "uid": "COM-005",
+      "channel": "社群问卷",
+      "baseline": {
+        "problem_type": "咨询与建议",
+        "refund_risk": "中",
+        "owner_team": "客服",
+        "group_id": "G16"
+      },
+      "after": {
+        "problem_type": "咨询与建议",
+        "refund_risk": "低",
+        "owner_team": "客服",
+        "group_id": "G16"
+      },
+      "gold": {
+        "problem_type": "咨询与建议",
+        "refund_risk": "低",
+        "owner_team": "客服",
+        "group_id": "G16"
+      },
+      "rule_ids": [
+        "R2_PURE_HOWTO_LOW"
+      ],
+      "rule_changes": [
+        {
+          "rule_id": "R2_PURE_HOWTO_LOW",
+          "field": "refund_risk",
+          "old": "中",
+          "new": "低"
+        }
+      ],
+      "rule_reasons": [
+        "规则R2：原文只是询问操作入口/方法，且无实际扣款或资金损失，降为低风险。"
+      ],
+      "baseline_needs_review": false,
+      "after_needs_review": true
+    },
+    {
+      "uid": "COM-015",
+      "channel": "社群问卷",
+      "baseline": {
+        "problem_type": "账号与权限",
+        "refund_risk": "中",
+        "owner_team": "客服",
+        "group_id": "G14"
+      },
+      "after": {
+        "problem_type": "账号与权限",
+        "refund_risk": "低",
+        "owner_team": "客服",
+        "group_id": "G14"
+      },
+      "gold": {
+        "problem_type": "账号与权限",
+        "refund_risk": "低",
+        "owner_team": "客服",
+        "group_id": "G14"
+      },
+      "rule_ids": [
+        "R2_PURE_HOWTO_LOW"
+      ],
+      "rule_changes": [
+        {
+          "rule_id": "R2_PURE_HOWTO_LOW",
+          "field": "refund_risk",
+          "old": "中",
+          "new": "低"
+        }
+      ],
+      "rule_reasons": [
+        "模型标记需人工复核",
+        "可能是领取入口咨询，也可能是会员券未到账，边界模糊",
+        "已付费续费但未获得权益，存在潜在争议",
+        "规则R2：原文只是询问操作入口/方法，且无实际扣款或资金损失，降为低风险。"
+      ],
+      "baseline_needs_review": true,
+      "after_needs_review": true
+    },
+    {
+      "uid": "SAL-008",
+      "channel": "销售/客户成功",
+      "baseline": {
+        "problem_type": "支付与退款",
+        "refund_risk": "中",
+        "owner_team": "客服",
+        "group_id": "G02"
+      },
+      "after": {
+        "problem_type": "支付与退款",
+        "refund_risk": "高",
+        "owner_team": "客服",
+        "group_id": "G02"
+      },
+      "gold": {
+        "problem_type": "支付与退款",
+        "refund_risk": "高",
+        "owner_team": "客服",
+        "group_id": "G02"
+      },
+      "rule_ids": [
+        "R1_PAID_BUT_PENDING_HIGH"
+      ],
+      "rule_changes": [
+        {
+          "rule_id": "R1_PAID_BUT_PENDING_HIGH",
+          "field": "refund_risk",
+          "old": "中",
+          "new": "高"
+        }
+      ],
+      "rule_reasons": [
+        "规则R1：原文表明已支付/已扣款但订单仍待支付，按已发生资金损失升级为高风险。"
+      ],
+      "baseline_needs_review": false,
+      "after_needs_review": true
+    },
+    {
+      "uid": "SAL-015",
+      "channel": "销售/客户成功",
+      "baseline": {
+        "problem_type": "服务体验",
+        "refund_risk": "中",
+        "owner_team": "客服",
+        "group_id": "G22"
+      },
+      "after": {
+        "problem_type": "服务体验",
+        "refund_risk": "低",
+        "owner_team": "客服",
+        "group_id": "G22"
+      },
+      "gold": {
+        "problem_type": "服务体验",
+        "refund_risk": "低",
+        "owner_team": "客服",
+        "group_id": "G22"
+      },
+      "rule_ids": [
+        "R3_SERVICE_ONLY_LOW"
+      ],
+      "rule_changes": [
+        {
+          "rule_id": "R3_SERVICE_ONLY_LOW",
+          "field": "refund_risk",
+          "old": "中",
+          "new": "低"
+        }
+      ],
+      "rule_reasons": [
+        "规则R3：主诉为服务承诺未兑现，未见退款/赔偿等资金诉求，按低风险处理。"
+      ],
+      "baseline_needs_review": false,
+      "after_needs_review": true
+    },
+    {
+      "uid": "SAL-025",
+      "channel": "销售/客户成功",
+      "baseline": {
+        "problem_type": "支付与退款",
+        "refund_risk": "高",
+        "owner_team": "销售",
+        "group_id": "G18"
+      },
+      "after": {
+        "problem_type": "支付与退款",
+        "refund_risk": "高",
+        "owner_team": "客服",
+        "group_id": "G19"
+      },
+      "gold": {
+        "problem_type": "支付与退款",
+        "refund_risk": "高",
+        "owner_team": "客服",
+        "group_id": "G19"
+      },
+      "rule_ids": [
+        "R7_REFUND_ROUTE_TO_SERVICE"
+      ],
+      "rule_changes": [
+        {
+          "rule_id": "R7_REFUND_ROUTE_TO_SERVICE",
+          "field": "group_id",
+          "old": "G18",
+          "new": "G19"
+        },
+        {
+          "rule_id": "R7_REFUND_ROUTE_TO_SERVICE",
+          "field": "owner_team",
+          "old": "销售",
+          "new": "客服"
+        }
+      ],
+      "rule_reasons": [
+        "模型标记需人工复核",
+        "已明确要求取消订单并退回 8000 元，涉及资金",
+        "销售转述企业客户合同条款与批量采购，按路由规则先命中销售",
+        "问题类型为支付与退款但最接近组G18为销售咨询组，建议人工确认是否新组",
+        "销售与客服归属边界模糊",
+        "高风险退款必须先人工复核",
+        "置信度 0.45 低于 0.70",
+        "组 G18 主类型为咨询与建议，与 problem_type=支付与退款 不一致",
+        "模型置信度 0.45 低于 0.70",
+        "问题组主类型与问题类型不一致，需人工复核",
+        "规则R7：主诉是取消订单并退款，销售转述的合同条款不改变主诉，改派客服/退款取消组（G19）。"
+      ],
+      "baseline_needs_review": true,
+      "after_needs_review": true
+    }
+  ]
+}

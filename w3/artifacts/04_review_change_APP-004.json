@@ -1,0 +1,16 @@
+{
+  "uid": "APP-004",
+  "review": {
+    "action": "modified",
+    "changed_fields": [
+      "final_refund_risk"
+    ],
+    "review_status": "已修改"
+  },
+  "bitable": {
+    "created": 0,
+    "updated": 1,
+    "unchanged": 0,
+    "failed": 0
+  }
+}

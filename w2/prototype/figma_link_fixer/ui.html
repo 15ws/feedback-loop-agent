@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <style>
+    body { margin: 0; padding: 18px; font: 13px/1.5 Inter, "Microsoft YaHei", sans-serif; color: #17212b; background: #fff; }
+    h1 { margin: 0 0 6px; font-size: 16px; }
+    p { margin: 0 0 12px; color: #5d6976; }
+    pre { margin: 0 0 12px; padding: 12px; border: 1px solid #d7e0e8; border-radius: 8px; background: #f6f9fb; white-space: pre-wrap; word-break: break-all; font: 12px/1.5 Consolas, monospace; max-height: 360px; overflow: auto; }
+    button { border: 0; border-radius: 7px; background: #0b6f62; color: #fff; padding: 8px 18px; font-size: 13px; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <h1>FeedbackLoop · Figma 原型链接修复</h1>
+  <p>把 html.to.design 生成的外部 URL 交互改为六屏之间的原生原型跳转。等待报告…</p>
+  <pre id="out">正在检查页面中的六屏与交互…</pre>
+  <button id="close">关闭</button>
+  <script>
+    window.onmessage = (event) => {
+      const message = event.data.pluginMessage;
+      if (!message || message.type !== "report") return;
+      document.getElementById("out").textContent = JSON.stringify(message.report, null, 2);
+    };
+    document.getElementById("close").onclick = () => parent.postMessage({ pluginMessage: { type: "close" } }, "*");
+  </script>
+</body>
+</html>
